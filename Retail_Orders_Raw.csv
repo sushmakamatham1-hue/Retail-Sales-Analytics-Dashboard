@@ -1,0 +1,616 @@
+﻿Order_ID,Order_Date,Customer_Name,City,Product,Category,Quantity,Unit_Price,Discount_Percent,Total_Amount,Payment_Method,Order_Status,Customer_Email
+ORD-10001,13/03/2025,Rahul Reddy,hyderabad,Water Bottle,HOME & KITCHEN,2,₹350.00,0,700.0,UPI,Returned,rahul.reddy54@example.com
+ORD-10002,2025-08-05,Ananya Nair,Jaipur,Water Bottle,HOME & KITCHEN,1,350.00,0,350.0,Debit Card,Pending,ananya.nair49@example.com
+ORD-10003,04-09-2025,Diya Singh,Pune,Bluetooth Speaker,Electronics,3,"1,595",0,"₹4,785.00",UPI,Delivered,diya.singh88@example.com
+ORD-10004,03-25-2025,Rahul Reddy,Jaipur,Notebook,stationery,,₹80.00,5,380.0,Cash,CANCELLED,rahul.reddy73@example.com
+ORD-10005,15-Mar-2025,Varun Gupta,Mumbai,Cotton T-Shirt,fashion,4,628.95,0,2515.8,debit card,shipped,varun.gupta15@example.com
+ORD-10006,07-15-2025,Rohan Kumar,Kolkata,Bluetooth Speaker,electronics,1,1522.50,15,1294.12,NET BANKING,Cancelled,rohan.kumar59@example.com
+ORD-10007,11-17-2025,Aarav Rao,Visakhapatnam,Notebook,Stationery,5,76.00,15,₹323.00,Debit Card,RETURNED,aarav.rao47@example.com
+ORD-10008,10-Feb-2025,Varun Rao,Mumbai,Wireless Mouse,Electronics,2 pcs,₹715.00,0,1430.0,upi,cancelled,varun.rao97@example.com
+ORD-10009,2025-09-22, Ishita Patel ,Pune,Running Shoes,Fashion,3,"₹1,890.00",0,5670.0,Cash,DELIVERED,ishita.patel9@example.com
+ORD-10010,2025-05-23,Varun Sharma,Delhi,USB-C Cable,electronics,5,250,15,"₹1,062.50",CASH,shipped,varun.sharma53@example.com
+ORD-10011,2025-02-25,Sneha Sharma,bangalore,Wireless Mouse,ELECTRONICS,4,,0,"₹2,600.00",credit card,Shipped,sneha.sharma2@example.com
+ORD-10012,20-Apr-2025,Diya Patel,CHENNAI,Running Shoes,Fashion,4 pcs,1890.00,0,7560.0,cash,DELIVERED,diya.patel8@example.com
+ORD-10013,27/10/2025,Priya Singh,Hyderabad,Coffee Mug,Home & Kitchen,1,₹209.00,15,₹177.65,Cash,returned,priya.singh73@example.com
+ORD-10014,08-03-2025,Ananya Das,Jaipur,Wireless Mouse,ELECTRONICS,5,₹617.50,15,2624.38,NET BANKING,Returned,ananya.das10@example.com
+ORD-10015,10-03-2025,Aarav Nair,,Bluetooth Speaker,ELECTRONICS,1,"₹1,377.50",5,1308.62,Credit Card,Returned,aarav.nair84@example.com
+ORD-10016,16-May-2025,Vikram Sharma,Visakhapatnam,Water Bottle,HOME & KITCHEN,1,350.00,15,297.5,UPI,DELIVERED,vikram.sharma7@example.com
+ORD-10017,03-08-2025,Diya Verma,Pune,Wireless Mouse,electronics,1,650,10,585.0,Debit Card,Shipped,diya.verma17@example.com
+ORD-10018,08/05/2025,Aarav Rao,,Wireless Mouse,electronics,3 pcs,₹650.00,15%,"₹1,657.50",UPI,pending,aarav.rao95@example.com
+ORD-10019,25/02/2025,Varun Gupta,Kolkata,Ball Pen Pack,Stationery,3,120.00,10,₹324.00,cash,DELIVERED,varun.gupta9@example.com
+ORD-10020,2025-06-19,Sanjay Rao,Delhi,Desk Lamp,home & kitchen,4,1045.00,5,3971.0,UPI,DELIVERED,sanjay.rao33@example.com
+ORD-10021,06-Jul-2025,Aarav Verma,hyderabad,Desk Lamp,HOME & KITCHEN,5,,5,4512.5,Cash,delivered,aarav.verma25@example.com
+ORD-10022,27-Jul-2025,Arjun Verma,CHENNAI,Bluetooth Speaker,Electronics,5,1450.00,5,6887.5,NET BANKING,DELIVERED,arjun.verma95@example.com
+ORD-10023,17-Feb-2025,Rohan Reddy,Pune,Desk Lamp,Home & Kitchen,5,950,0,"₹4,750.00",Credit Card,Pending,rohan.reddy92@example.com
+ORD-10024,03-Jan-2025,Ishita Verma,Vijayawada,Running Shoes,fashion,2,"₹1,800.00",0,3600.0,upi,cancelled,ishita.verma68@example.com
+ORD-10025,07/08/2025,Vikram Das,Delhi,Cotton T-Shirt,FASHION,5,658.90,0,3294.5,Net Banking,CANCELLED,vikram.das37@example.com
+ORD-10026,12-Mar-2025,Ananya Rao,Delhi,Coffee Mug,home & kitchen,5,209.00,10,₹940.50,Credit Card,Shipped,ananya.rao90@example.com
+ORD-10027,02-Jun-2025,Aarav Das,Kolkata,Cotton T-Shirt,FASHION,1,₹599.00,15,509.15,cash,Cancelled,aarav.das17@example.com
+ORD-10028,14-Jan-2025,Priya Singh,HYDERABAD,Running Shoes,Fashion,5,"₹1,980.00",0,9900.0,upi,Cancelled,priya.singh54@example.com
+ORD-10029,2025-06-29,Kiran Reddy,Vijayawada,Wireless Mouse,Electronics,5,₹617.50,0,3087.5,Credit Card,Delivered,kiran.reddy90@example.com
+ORD-10030,25/03/2025,Kiran Gupta,Chennai,Bluetooth Speaker,ELECTRONICS,5 pcs,"1,378",15,"₹5,854.38",DEBIT CARD,delivered,kiran.gupta88@example.com
+ORD-10031,08/08/2025,Priya Reddy,Jaipur,Wireless Mouse,Electronics,3,715.00,15,1823.25,debit card,DELIVERED,priya.reddy84@example.com
+ORD-10032,31-Oct-2025,Kiran Das,Visakhapatnam,Cotton T-Shirt,FASHION,4,628.95,0,2515.8,Debit Card,PENDING,kiran.das28@example.com
+ORD-10033,12-Oct-2025, Meera Rao ,Delhi,Water Bottle,Home & Kitchen,5,350.00,0%,1750.0,upi,returned,meera.rao38@example.com
+ORD-10034,31/08/2025,Ananya Verma,Mumbai,Water Bottle,home & kitchen,5,350.00,5,1662.5,net banking,returned,ananya.verma98@example.com
+ORD-10035,2025-10-29, Ishita Kumar ,Mumbai,Ball Pen Pack,Stationery,4,120.00,5,₹456.00,Net Banking,RETURNED,ishita.kumar90@example.com
+ORD-10036,2025-08-29,Rohan Nair,Bengaluru,Wireless Mouse,Electronics,5,₹650.00,5,3087.5,cash,CANCELLED,rohan.nair39@example.com
+ORD-10037,2025-11-02,Diya Patel,Bangalore,Desk Lamp,HOME & KITCHEN,4,1045.00,15,3553.0,net banking,SHIPPED,diya.patel28@example.com
+ORD-10038,08-Feb-2025,Kiran Reddy,CHENNAI,Ball Pen Pack,stationery,2,₹132.00,10,237.6,credit card,delivered,
+ORD-10039,26-Apr-2025,Sanjay Das,Mumbai,Running Shoes,Fashion,1,"1,980",0,1980.0,credit card,Pending,sanjay.das35@example.com
+ORD-10040,01-21-2025,Vikram Singh,Vijayawada,Cotton T-Shirt,Fashion,1 pcs,658.90,15,560.07,Cash,Pending,vikram.singh23@example.com
+ORD-10041,08-12-2025,Sneha Singh,Vijayawada,Water Bottle,HOME & KITCHEN,2,385.00,10,693.0,cash,DELIVERED,sneha.singh98@example.com
+ORD-10042,15-Jun-2025,Vikram Sharma,Vijayawada,USB-C Cable,electronics,3,₹250.00,15,637.5,upi,cancelled,vikram.sharma27@example.com
+ORD-10043,2025-03-04,Kiran Singh,chennai,Water Bottle,Home & Kitchen,4,367.50,0,1470.0,UPI,RETURNED,kiran.singh20@example.com
+ORD-10044,30-Aug-2025,Sneha Rao,Visakhapatnam,Water Bottle,HOME & KITCHEN,4,368,15,1249.5,CREDIT CARD,Cancelled,sneha.rao35@example.com
+ORD-10045,08/09/2025,Neha Sharma,Pune,Water Bottle,HOME & KITCHEN,5,385,15,1636.25,CREDIT CARD,CANCELLED,neha.sharma53@example.com
+ORD-10046,11/09/2025,Aarav Gupta,,Running Shoes,Fashion,4,1800.00,15,6120.0,UPI,SHIPPED,aarav.gupta34@example.com
+ORD-10047,14-Jul-2025,Meera Das,Kolkata,USB-C Cable,electronics,3,275,15,701.25,Debit Card,Cancelled,meera.das91@example.com
+ORD-10048,24/01/2025,Neha Reddy,Vijayawada,Notebook,STATIONERY,3,76.00,5,₹216.60,Debit Card,DELIVERED,neha.reddy80@example.com
+ORD-10049,08-25-2025,Rahul Patel,Vijayawada,Bluetooth Speaker,ELECTRONICS,2,"₹1,450.00",5,2755.0,DEBIT CARD,CANCELLED,rahul.patel33@example.com
+ORD-10050,2025-05-02,Sneha Rao,Mumbai,Running Shoes,fashion,4 pcs,1710.00,5,6498.0,Cash,RETURNED,sneha.rao37@example.com
+ORD-10051,14-Nov-2025,Sanjay Patel,Jaipur,Coffee Mug,HOME & KITCHEN,2,220.00,0,440.0,Debit Card,SHIPPED,sanjay.patel70@example.com
+ORD-10052,12-May-2025,Varun Gupta,Visakhapatnam,Desk Lamp,HOME & KITCHEN,3,₹950.00,5,2707.5,Cash,Pending,varun.gupta47@example.com
+ORD-10053,08-21-2025,Diya Verma,HYDERABAD,Water Bottle,home & kitchen,5,332.50,15,1413.12,Debit Card,PENDING,diya.verma9@example.com
+ORD-10054,24-Jan-2025,Rahul Nair,Pune,Running Shoes,Fashion,1,1800.00,10,1620.0,UPI,Pending,rahul.nair54@example.com
+ORD-10055,2025-01-17,Rahul Reddy,Vijayawada,Bluetooth Speaker,Electronics,4 pcs,"1,450",10,5220.0,,SHIPPED,rahul.reddy16@example.com
+ORD-10056,01-26-2025,Neha Nair,bangalore,Ball Pen Pack,Stationery,5,₹114.00,0,570.0,DEBIT CARD,Shipped,neha.nair77@example.com
+ORD-10057,31-Mar-2025,Aarav Rao,Chennai,Notebook,STATIONERY,5,₹80.00,0,₹400.00,UPI,Delivered,aarav.rao61@example.com
+ORD-10058,15-Sep-2025,,visakhapatnam,Bluetooth Speaker,electronics,1,1522.50,0,1522.5,credit card,returned,sneha.gupta92@example.com
+ORD-10059,17-Mar-2025,Varun Nair,bangalore,USB-C Cable,electronics,3,275.00,5,783.75,UPI,shipped,varun.nair84@example.com
+ORD-10060,31-Jul-2025,Rahul Singh,Mumbai,Running Shoes,fashion,4,1800.00,10,"₹6,480.00",debit card,Cancelled,rahul.singh12@example.com
+ORD-10061,10-28-2025,Arjun Reddy,Delhi,Notebook,STATIONERY,5 pcs,76,5,₹361.00,NET BANKING,RETURNED,arjun.reddy74@example.com
+ORD-10062,2025-06-29,Vikram Patel,CHENNAI,Cotton T-Shirt,fashion,2,569,0,1138.1,net banking,Pending,vikram.patel89@example.com
+ORD-10063,29/06/2025,Kiran Sharma,,Water Bottle,home & kitchen,3,350.00,0,1050.0,UPI,SHIPPED,kiran.sharma21@example.com
+ORD-10064,27/01/2025,,Delhi,Bluetooth Speaker,electronics,5,1377.50,15,5854.38,credit card,Shipped,meera.rao56@example.com
+ORD-10065,2025-01-24,Diya Rao,Jaipur,cotton t-shirt,Fashion,5 pcs,599.00,15,2545.75,credit card,Cancelled,diya.rao23@example.com
+ORD-10066,01-Jul-2025,Rohan Verma,Vizag,Ball Pen Pack,Stationery,5,132.00,0,660.0,UPI,CANCELLED,rohan.verma42@example.com
+ORD-10067,2025-02-24,Rohan Das,,Coffee Mug,home & kitchen,1,231.00,15,196.35,credit card,Cancelled,rohan.das66@example.com
+ORD-10068,16-Mar-2025,Ananya Gupta,Delhi,Notebook,stationery,2 pcs,76.00,0,152.0,Debit Card,Shipped,ananya.gupta83@example.com
+ORD-10069,02-04-2025,Rahul Das,Delhi,Coffee Mug,home & kitchen,2,231.00,5,₹438.90,cash,Cancelled,rahul.das12@example.com
+ORD-10070,2025-10-11,Priya Das,visakhapatnam,Running Shoes,Fashion,4,"₹1,980.00",15,"₹6,732.00",UPI,CANCELLED,priya.das92@example.com
+ORD-10071,08-13-2025,Diya Singh,Chennai,Wireless Mouse,ELECTRONICS,2,682.50,15,"₹1,160.25",net banking,RETURNED,diya.singh87@example.com
+ORD-10072,11-Feb-2025,Arjun Rao,Pune,Bluetooth Speaker,electronics,2,"1,450",5,2755.0,NET BANKING,shipped,arjun.rao17@example.com
+ORD-10073,2025-01-10,Rahul Singh,Bengaluru,Running Shoes,FASHION,5,"₹1,800.00",0,"₹9,000.00",Debit Card,PENDING,rahul.singh95@example.com
+ORD-10074,02/11/2025,Varun Singh,Hyderabad,Coffee Mug,home & kitchen,5,₹220.00,0,1100.0,Cash,shipped,varun.singh97@example.com
+ORD-10075,29/08/2025,Ishita Nair,Mumbai,Desk Lamp,HOME & KITCHEN,2,950.00,15,"₹1,615.00",credit card,PENDING,ishita.nair62@example.com
+ORD-10076,2025-05-26,Neha Gupta,Vizag,USB-C Cable,electronics,5,238,5,1128.12,upi,Shipped,neha.gupta48@example.com
+ORD-10077,13-Jun-2025,Ananya Verma,Bengaluru,Coffee Mug,Home & Kitchen,2,₹209.00,0,418.0,upi,PENDING,ananya.verma3@example.com
+ORD-10078,05-Aug-2025,Kiran Patel,CHENNAI,Desk Lamp,Home & Kitchen,5,1045.00,0%,"₹5,225.00",UPI,Pending,kiran.patel66@example.com
+ORD-10079,2025-11-11,Priya Patel,CHENNAI,Water Bottle,Home & Kitchen,4,332.50,15,1130.5,DEBIT CARD,shipped,priya.patel82@example.com
+ORD-10080,26-Jun-2025,Arjun Gupta,Pune,Wireless Mouse,Electronics,3,617.50,15,1574.62,credit card,Delivered,arjun.gupta24@example.com
+ORD-10081,14/04/2025,Sanjay Kumar,Bangalore,Cotton T-Shirt,FASHION,1 pcs,599.00,0,599.0,upi,shipped,sanjay.kumar7@example.com
+ORD-10082,24-Jul-2025,Neha Gupta,Pune,USB-C Cable,ELECTRONICS,3,262.50,5,₹748.12,cash,cancelled,neha.gupta24@example.com
+ORD-10083,06-01-2025,Vikram Rao,Delhi,USB-C Cable,Electronics,1,₹250.00,15,212.5,debit card,cancelled,vikram.rao82@example.com
+ORD-10084,2025-03-23,Sanjay Sharma,bangalore,Running Shoes,FASHION,3,1980.00,15,5049.0,,Shipped,sanjay.sharma48@example.com
+ORD-10085,07-07-2025,,Bengaluru,Bluetooth Speaker,Electronics,2,"1,595",5,"₹3,030.50",CASH,Pending,meera.nair79@example.com
+ORD-10086,20/08/2025,Kiran Nair,,USB-C Cable,electronics,2,238,0,475.0,CREDIT CARD,CANCELLED,kiran.nair16@example.com
+ORD-10087,11-Oct-2025,Ananya Kumar,Mumbai,Cotton T-Shirt,fashion,1,599.00,10,539.1,Net Banking,Pending,ananya.kumar41@example.com
+ORD-10088,07/03/2025,Rahul Reddy,Vijayawada,Cotton T-Shirt,FASHION,5,599.00,0,"₹2,995.00",Net Banking,returned,rahul.reddy37@example.com
+ORD-10089,03-06-2025,Neha Reddy,Pune,Ball Pen Pack,stationery,,,15,510.0,Debit Card,returned,neha.reddy4@example.com
+ORD-10090,2025-08-02,Diya Sharma,Jaipur,Water Bottle,home & kitchen,2,385.00,10,693.0,net banking,DELIVERED,diya.sharma60@example.com
+ORD-10091,26-Jun-2025,Ananya Gupta,Jaipur,Notebook,STATIONERY,3,,5,₹228.00,cash,Shipped,ananya.gupta21@example.com
+ORD-10092,09-13-2025,Neha Gupta,Jaipur,Coffee Mug,HOME & KITCHEN,2 pcs,220,10,396.0,Net Banking,Cancelled,neha.gupta77@example.com
+ORD-10093,09-Aug-2025,Varun Nair,Pune,Desk Lamp,HOME & KITCHEN,1,,5,857.38,credit card,Pending,
+ORD-10094,07-21-2025,Neha Das,Jaipur,USB-C Cable,Electronics,2,237.50,15,₹403.75,DEBIT CARD,Pending,neha.das20@example.com
+ORD-10095,03-25-2025,Priya Singh,chennai,Coffee Mug,HOME & KITCHEN,5,220.00,5,1045.0,CASH,returned,
+ORD-10096,24/10/2025,Priya Rao,hyderabad,Bluetooth Speaker,ELECTRONICS,4,"1,450",0,"₹5,800.00",NET BANKING,Shipped,priya.rao15@example.com
+ORD-10097,31-Jul-2025,Ananya Sharma,Vijayawada,Coffee Mug,home & kitchen,4,220.00,15,748.0,Credit Card,cancelled,ananya.sharma23@example.com
+ORD-10098,09-Nov-2025,Sneha Singh,Delhi,Desk Lamp,home & kitchen,3 pcs,950.00,0,2850.0,Cash,SHIPPED,sneha.singh93@example.com
+ORD-10099,22/07/2025,Kiran Rao,Bengaluru,Bluetooth Speaker,ELECTRONICS,5,1522.50,5,7231.88,Debit Card,shipped,kiran.rao72@example.com
+ORD-10100,03/05/2025,,Chennai,usb-c cable,electronics,5,275.00,15,1168.75,Credit Card,Delivered,ishita.rao21@example.com
+ORD-10101,27-May-2025,Arjun Nair,Vijayawada,Ball Pen Pack,stationery,3,₹120.00,15,306.0,UPI,delivered,arjun.nair5@example.com
+ORD-10102,05-Jan-2025,Neha Verma,Vijayawada,Notebook,STATIONERY,3 pcs,76.00,15,193.8,debit card,RETURNED,neha.verma43@example.com
+ORD-10103,06-01-2025,Rohan Nair,Pune,Notebook,STATIONERY,1,80.00,0%,₹80.00,net banking, shipped ,rohan.nair50@example.com
+ORD-10104,10-21-2025,Ananya Nair,Pune,Coffee Mug,Home & Kitchen,3,₹242.00,5,689.7,UPI,pending,ananya.nair38@example.com
+ORD-10105,2025-03-20,Meera Das,Mumbai,Ball Pen Pack,stationery,2,126,5,239.4,cash,returned,meera.das47@example.com
+ORD-10106,2025-04-14,Diya Das,Bengaluru,Wireless Mouse,ELECTRONICS,5,₹715.00,0,3575.0,net banking,returned,diya.das8@example.com
+ORD-10107,01-30-2025,Sneha Kumar,visakhapatnam,Running Shoes,Fashion,4,1980.00,5,"₹7,524.00",net banking,CANCELLED,sneha.kumar8@example.com
+ORD-10108,04-03-2025, Varun Reddy ,Vijayawada,Wireless Mouse,ELECTRONICS,3,682,5,"₹1,945.12",credit card,CANCELLED,varun.reddy51@example.com
+ORD-10109,2025-08-26,Vikram Kumar,Mumbai,Wireless Mouse,Electronics,1,650,15,552.5,net banking,Cancelled,vikram.kumar79@example.com
+ORD-10110,2025-11-01,Sanjay Sharma,Mumbai,Ball Pen Pack,Stationery,1,₹114.00,15,96.9,UPI,cancelled,sanjay.sharma30@example.com
+ORD-10111,02-May-2025,Neha Das,Delhi,Bluetooth Speaker,ELECTRONICS,5,"1,450",15,6162.5,debit card,SHIPPED,neha.das45@example.com
+ORD-10112,18-Mar-2025,Rahul Verma,visakhapatnam,Coffee Mug,HOME & KITCHEN,4,231,0,924.0,Debit Card,Cancelled,rahul.verma18@example.com
+ORD-10113,19/08/2025,Arjun Patel,Pune,Ball Pen Pack,Stationery,3,114,15,₹290.70,debit card,DELIVERED,arjun.patel43@example.com
+ORD-10114,05-May-2025,Kiran Sharma,Mumbai,Ball Pen Pack,stationery,1,126.00,10,113.4,net banking,SHIPPED,kiran.sharma93@example.com
+ORD-10115,24-Jan-2025,Sneha Gupta,Mumbai,Coffee Mug,HOME & KITCHEN,3,231.00,0,693.0,NET BANKING,shipped,sneha.gupta71@example.com
+ORD-10116,2025-03-28,Rahul Gupta,Pune,Cotton T-Shirt,Fashion,4 pcs,629,0,"₹2,515.80",DEBIT CARD,shipped,rahul.gupta81@example.com
+ORD-10117,22-Aug-2025,Ananya Reddy,chennai,wireless mouse,electronics,2,₹715.00,15,1215.5,debit card,delivered,ananya.reddy36@example.com
+ORD-10118,24-Feb-2025,Vikram Rao,Hyderabad,Desk Lamp,Home & Kitchen,4,950.00,0,"₹3,800.00",UPI,returned,vikram.rao90@example.com
+ORD-10119,2025-07-14, Ananya Rao ,Bengaluru,Wireless Mouse,electronics,1,682.50,10,614.25,CASH,Returned,ananya.rao30@example.com
+ORD-10120,2025-05-24,Ananya Das,Vijayawada,Water Bottle,HOME & KITCHEN,1,,0,332.5,Net Banking,Returned,ananya.das73@example.com
+ORD-10121,02-10-2025,Neha Verma,Visakhapatnam,Coffee Mug,HOME & KITCHEN,,220,0,880.0,Net Banking,Pending,neha.verma58@example.com
+ORD-10122,06/04/2025,Sneha Patel,Delhi,Desk Lamp,Home & Kitchen,4,₹997.50,0,3990.0,Net Banking,cancelled,sneha.patel14@example.com
+ORD-10123,2025-02-22,,Pune,Cotton T-Shirt,FASHION,3,₹599.00,0,"₹1,797.00",CREDIT CARD,delivered,diya.sharma50@example.com
+ORD-10124,05-May-2025,Aarav Rao,Kolkata,Running Shoes,Fashion,1,1980.00,0,1980.0,net banking,Returned,aarav.rao47@example.com
+ORD-10125,23/08/2025,Kiran Patel,Vijayawada,Bluetooth Speaker,ELECTRONICS,5,1450.00,5,6887.5,UPI,SHIPPED,kiran.patel89@example.com
+ORD-10126,30/05/2025,Ananya Nair,Delhi,Notebook,STATIONERY,4,80.00,0,320.0,cash,RETURNED,ananya.nair94@example.com
+ORD-10127,13-Sep-2025,Sneha Patel,Vijayawada,Water Bottle,home & kitchen,1,367.50,0,367.5,CREDIT CARD,Pending,sneha.patel89@example.com
+ORD-10128,23-Nov-2025,Arjun Singh,hyderabad,Coffee Mug,home & kitchen,5,₹242.00,0,1210.0,UPI,DELIVERED,arjun.singh56@example.com
+ORD-10129,2025-09-23,Diya Sharma,Bengaluru,Water Bottle,HOME & KITCHEN,2,385.00,15,₹654.50,net banking,RETURNED,diya.sharma11@example.com
+ORD-10130,2025-04-16,Diya Kumar,Delhi,Water Bottle,Home & Kitchen,3,367.50,5,1047.38,NET BANKING,CANCELLED,diya.kumar14@example.com
+ORD-10131,23/03/2025,Rahul Kumar,Mumbai,Desk Lamp,Home & Kitchen,2,1045.00,10,"₹1,881.00",DEBIT CARD,RETURNED,rahul.kumar1@example.com
+ORD-10132,22-Feb-2025,Ishita Patel,Mumbai,Water Bottle,Home & Kitchen,1,385.00,5,365.75,Net Banking,SHIPPED,ishita.patel45@example.com
+ORD-10133,30/10/2025,Meera Nair,Jaipur,Notebook,Stationery,3,88.00,5,250.8,UPI,SHIPPED,meera.nair63@example.com
+ORD-10134,28-May-2025,Rahul Singh,CHENNAI,Desk Lamp,home & kitchen,2 pcs,997.50,5,1895.25,credit card,Shipped,rahul.singh91@example.com
+ORD-10135,2025-01-16,Neha Nair,Vijayawada,Notebook,Stationery,1,88.00,0,88.0,credit card,pending,neha.nair70@example.com
+ORD-10136,22/04/2025,Neha Gupta,Vizag,Wireless Mouse,Electronics,4,715.00,0,2860.0,,DELIVERED,neha.gupta89@example.com
+ORD-10137,04-16-2025,Meera Das,Kolkata,Notebook,stationery,5,80.00,15,340.0,CREDIT CARD,DELIVERED,meera.das87@example.com
+ORD-10138,06-Mar-2025,Neha Reddy,chennai,Running Shoes,FASHION,1,"₹1,800.00",0,1800.0,CREDIT CARD,Shipped,neha.reddy99@example.com
+ORD-10139,07-Sep-2025,Diya Verma,visakhapatnam,Water Bottle,Home & Kitchen,3,368,0,1102.5,debit card,returned,diya.verma28@example.com
+ORD-10140,23/10/2025,Sneha Rao,Delhi,Water Bottle,home & kitchen,3,385.00,10%,"₹1,039.50",Credit Card,Returned,sneha.rao55@example.com
+ORD-10141,2025-07-04,Ananya Kumar,Pune,notebook,Stationery,3,76.00,5,216.6,DEBIT CARD,DELIVERED,ananya.kumar17@example.com
+ORD-10142,06-25-2025,Priya Patel,Vizag,Cotton T-Shirt,Fashion,1,569.05,0,569.05,upi,Cancelled,priya.patel97@example.com
+ORD-10143,05/01/2025,Neha Kumar,CHENNAI,USB-C Cable,electronics,5,275.00,10,1237.5,NET BANKING,Shipped,neha.kumar97@example.com
+ORD-10144,03-13-2025, Diya Das ,Kolkata,Coffee Mug,home & kitchen,4,220,0,₹880.00,,pending,diya.das25@example.com
+ORD-10145,17-Jul-2025,Ishita Verma,Pune,Wireless Mouse,electronics,2 pcs,₹682.50,10,1228.5,upi,Shipped,ishita.verma98@example.com
+ORD-10146,15/05/2025,Sneha Reddy,HYDERABAD,Bluetooth Speaker,electronics,1,1377.50,0,1377.5,CREDIT CARD,DELIVERED,sneha.reddy66@example.com
+ORD-10147,10-28-2025,Varun Patel,chennai,Desk Lamp,Home & Kitchen,3,997.50,10,2693.25,UPI,Pending,varun.patel23@example.com
+ORD-10148,2025-06-27,Diya Sharma,Chennai,Wireless Mouse,ELECTRONICS,2,682,5,1296.75,NET BANKING,Returned,diya.sharma68@example.com
+ORD-10149,2025-09-19,Diya Rao,Jaipur,USB-C Cable,ELECTRONICS,4,262.50,10,₹945.00,debit card,Delivered,diya.rao32@example.com
+ORD-10150,2025-01-19,Aarav Nair,Delhi,Running Shoes,Fashion,2,1800.00,0,"₹3,600.00",NET BANKING,CANCELLED,aarav.nair6@example.com
+ORD-10151,14-Feb-2025,Arjun Reddy,Vijayawada,Water Bottle,Home & Kitchen,3,350.00,0,1050.0,NET BANKING,CANCELLED,arjun.reddy94@example.com
+ORD-10152,13/01/2025,Varun Singh,,Notebook,STATIONERY,1,84.00,5,79.8,CREDIT CARD,Returned,varun.singh19@example.com
+ORD-10153,31/07/2025,Ishita Rao,bangalore,Wireless Mouse,Electronics,2,715.00,0,"₹1,430.00",Debit Card,cancelled,ishita.rao41@example.com
+ORD-10154,30/04/2025,Varun Verma,Delhi,Coffee Mug,Home & Kitchen,4,220.00,0,880.0,UPI,Shipped,varun.verma16@example.com
+ORD-10155,17-Jun-2025,Diya Kumar,Pune,Bluetooth Speaker,ELECTRONICS,1,"1,450",0,"₹1,450.00",Credit Card,delivered,diya.kumar71@example.com
+ORD-10156,2025-01-07,Ananya Reddy,Vijayawada,USB-C Cable,ELECTRONICS,2,237.50,0,475.0,UPI,SHIPPED,ananya.reddy83@example.com
+ORD-10157,25/08/2025,Sneha Kumar,Bangalore,Coffee Mug,home & kitchen,1,209.00,15,177.65,upi,SHIPPED,sneha.kumar20@example.com
+ORD-10158,13/09/2025,Aarav Das,Jaipur,Bluetooth Speaker,Electronics,2,"₹1,450.00",10,2610.0,cash,RETURNED,aarav.das3@example.com
+ORD-10159,10-17-2025,Arjun Gupta,Vijayawada,Desk Lamp,Home & Kitchen,4,₹950.00,10,3420.0,net banking,Pending,arjun.gupta68@example.com
+ORD-10160,05-04-2025,Meera Das,Mumbai,Notebook,stationery,1 pcs,80.00,0,80.0,debit card,RETURNED,
+ORD-10161,04-07-2025,Aarav Gupta,Jaipur,Bluetooth Speaker,ELECTRONICS,2,1595.00,5,3030.5,Cash,Returned,aarav.gupta17@example.com
+ORD-10162,28/10/2025,Meera Kumar,Delhi,Wireless Mouse,Electronics,1 pcs,650.00,15,552.5,CREDIT CARD,DELIVERED,meera.kumar56@example.com
+ORD-10163,02-Jul-2025, Sanjay Nair ,Delhi,Notebook,STATIONERY,5,₹88.00,0,₹440.00,CREDIT CARD,returned,sanjay.nair73@example.com
+ORD-10164,2025-11-24,Aarav Kumar,Jaipur,Coffee Mug,HOME & KITCHEN,5,220.00,10,990.0,Net Banking,delivered,aarav.kumar94@example.com
+ORD-10165,08-May-2025,Varun Gupta,Vijayawada,Wireless Mouse,electronics,3,650,5,1852.5,UPI,Pending,varun.gupta49@example.com
+ORD-10166,2025-02-07,Diya Nair,Jaipur,Ball Pen Pack,STATIONERY,2,126.00,0,₹252.00,UPI,Pending,diya.nair62@example.com
+ORD-10167,03-22-2025,Ishita Sharma,Kolkata,Notebook,Stationery,5,84.00,5,399.0,UPI, DELIVERED ,ishita.sharma74@example.com
+ORD-10168,2025-08-07,Vikram Nair,CHENNAI,Wireless Mouse,Electronics,3,618,15,1574.62,UPI,Pending,vikram.nair63@example.com
+ORD-10169,2025-07-09,Varun Rao,Bangalore,Desk Lamp,Home & Kitchen,4,₹950.00,0,3800.0,cash,PENDING,varun.rao13@example.com
+ORD-10170,11-Oct-2025,Diya Gupta,Vizag,Running Shoes,fashion,5,"₹1,800.00",15,7650.0,upi,cancelled,diya.gupta65@example.com
+ORD-10171,18/08/2025,Priya Singh,Jaipur,Bluetooth Speaker,Electronics,2,1377.50,0,2755.0,credit card,Shipped,priya.singh94@example.com
+ORD-10172,2025-10-10,Varun Reddy,Bangalore,Running Shoes,Fashion,5,1890.00,15,"₹8,032.50",DEBIT CARD,pending,varun.reddy13@example.com
+ORD-10173,16-Jul-2025,Sanjay Rao,Vizag,Coffee Mug,Home & Kitchen,4,220.00,15,748.0,cash,Returned,sanjay.rao31@example.com
+ORD-10174,05-Jun-2025,Aarav Nair,,Coffee Mug,Home & Kitchen,1 pcs,,10,198.0,debit card,Pending,aarav.nair57@example.com
+ORD-10175,2025-09-21,Ananya Verma,Vijayawada,Desk Lamp,Home & Kitchen,3,₹902.50,5,2572.12,CREDIT CARD,delivered,
+ORD-10176,23/07/2025,Ishita Patel,Pune,Coffee Mug,HOME & KITCHEN,4,242.00,0,968.0,upi,delivered,ishita.patel89@example.com
+ORD-10177,2025-10-20,Diya Rao,,Running Shoes,Fashion,1,"₹1,800.00",0,1800.0,CREDIT CARD,SHIPPED,diya.rao23@example.com
+ORD-10178,2025-11-26,Priya Sharma,Mumbai,water bottle,HOME & KITCHEN,,350,10,1575.0,Debit Card,CANCELLED,priya.sharma48@example.com
+ORD-10179,04/09/2025,Vikram Das,Jaipur,Water Bottle,HOME & KITCHEN,3,332.50,5,₹947.62,UPI,PENDING,vikram.das77@example.com
+ORD-10180,13-May-2025,Arjun Gupta,chennai,Wireless Mouse,Electronics,4 pcs,650.00,10,2340.0,CASH,cancelled,arjun.gupta65@example.com
+ORD-10181,08-30-2025,Kiran Kumar,Visakhapatnam,Notebook,stationery,3,76.00,15,193.8,CREDIT CARD,PENDING,kiran.kumar60@example.com
+ORD-10182,14/11/2025,Neha Reddy,Vijayawada,Wireless Mouse,electronics,5,₹715.00,0,3575.0,UPI,CANCELLED,
+ORD-10183,07-Sep-2025,Varun Nair,chennai,Coffee Mug,Home & Kitchen,2,209.00,5,397.1,,Shipped,varun.nair17@example.com
+ORD-10184,2025-07-16,Priya Verma,Kolkata,Running Shoes,fashion,4,1890.00,15,"₹6,426.00",UPI,DELIVERED,priya.verma89@example.com
+ORD-10185,15/09/2025,Varun Gupta,Pune,Notebook,Stationery,1,84.00,0,84.0,net banking,PENDING,varun.gupta46@example.com
+ORD-10186,04-25-2025,Sanjay Patel,chennai,Running Shoes,fashion,1,1800.00,0,1800.0,Credit Card,Shipped,sanjay.patel77@example.com
+ORD-10187,2025-08-16,Aarav Reddy,HYDERABAD,Wireless Mouse,ELECTRONICS,1,,15,580.12,Cash,delivered,aarav.reddy78@example.com
+ORD-10188,02-Mar-2025,Ishita Kumar,Kolkata,USB-C Cable,Electronics,5,275,0%,1375.0,Debit Card,delivered,ishita.kumar64@example.com
+ORD-10189,07-Jan-2025,Varun Patel,Vijayawada,Coffee Mug,Home & Kitchen,2,209,15,355.3,UPI,Delivered,varun.patel60@example.com
+ORD-10190,06-10-2025,Aarav Reddy,Chennai,Wireless Mouse,Electronics,3,650,0,1950.0,CASH,Delivered,aarav.reddy44@example.com
+ORD-10191,17-Jul-2025, Rohan Reddy ,Kolkata,Running Shoes,Fashion,4,,0,7200.0,CASH, cancelled ,rohan.reddy24@example.com
+ORD-10192,05/09/2025,Priya Verma,Delhi,Bluetooth Speaker,Electronics,1,"₹1,450.00",10,1305.0,cash, Delivered ,priya.verma44@example.com
+ORD-10193,04-Sep-2025,Vikram Singh,Jaipur,USB-C Cable,Electronics,4,250.00,0,"₹1,000.00",Debit Card,cancelled,
+ORD-10194,01-May-2025,Aarav Singh,Mumbai,Desk Lamp,Home & Kitchen,4,997.50,10,"₹3,591.00",upi,CANCELLED,aarav.singh1@example.com
+ORD-10195,10-15-2025,Neha Reddy,Jaipur,Bluetooth Speaker,Electronics,3,1595.00,5,4545.75,credit card,Cancelled,neha.reddy98@example.com
+ORD-10196,08/10/2025,Rahul Patel,Hyderabad,Coffee Mug,Home & Kitchen,3,220.00,0,660.0,,PENDING,rahul.patel51@example.com
+ORD-10197,24-Jan-2025,Ananya Nair,Mumbai,Coffee Mug,home & kitchen,1,231.00,10,₹207.90,NET BANKING,delivered,ananya.nair66@example.com
+ORD-10198,18-Jul-2025,Sanjay Kumar,,Notebook,STATIONERY,2,76,5,144.4,NET BANKING,returned,sanjay.kumar78@example.com
+ORD-10199,11-20-2025,Ishita Singh,,Desk Lamp,home & kitchen,3,"1,045",0,"₹3,135.00",CREDIT CARD,SHIPPED,ishita.singh72@example.com
+ORD-10200,05/08/2025,Sneha Das,Jaipur,Running Shoes,FASHION,5,"₹1,800.00",0,9000.0,UPI,Returned,sneha.das19@example.com
+ORD-10201,2025-07-03,Neha Sharma,Pune,Ball Pen Pack,stationery,5,114.00,15,484.5,CASH,delivered,neha.sharma88@example.com
+ORD-10202,2025-11-14,Meera Singh,hyderabad,Wireless Mouse,electronics,3,650.00,5,1852.5,CASH,shipped,meera.singh66@example.com
+ORD-10203,05-16-2025,Diya Verma,HYDERABAD,Running Shoes,Fashion,3,"₹1,980.00",15,"₹5,049.00",credit card,SHIPPED,diya.verma81@example.com
+ORD-10204,07/02/2025,Priya Rao,Vijayawada,Bluetooth Speaker,electronics,,1450.00,0,7250.0,DEBIT CARD,Returned,priya.rao38@example.com
+ORD-10205,2025-02-28,Ananya Das,visakhapatnam,Cotton T-Shirt,fashion,5 pcs,569.05,0,2845.25,Debit Card,cancelled,
+ORD-10206,2025-09-07,Aarav Singh,Delhi,Desk Lamp,home & kitchen,5,997.50,0,"₹4,987.50",UPI,Pending,aarav.singh28@example.com
+ORD-10207,2025-02-06,Neha Verma,bangalore,Ball Pen Pack,STATIONERY,5,₹126.00,10,567.0,Credit Card,Delivered,neha.verma34@example.com
+ORD-10208,01-09-2025,Arjun Verma,Vijayawada,Running Shoes,fashion,4,1800.00,15,6120.0,CASH,delivered,arjun.verma88@example.com
+ORD-10209,22/07/2025,Kiran Das,bangalore,Water Bottle,Home & Kitchen,4,367.50,0,1470.0,UPI,Cancelled,kiran.das94@example.com
+ORD-10210,03-05-2025,Rahul Gupta,hyderabad,Desk Lamp,HOME & KITCHEN,5 pcs,950.00,15,4037.5,UPI,delivered,rahul.gupta66@example.com
+ORD-10211,10-Apr-2025,Rohan Kumar,Chennai,Ball Pen Pack,stationery,5,120.00,15,₹510.00,UPI,SHIPPED,rohan.kumar86@example.com
+ORD-10212,04-10-2025,Rahul Patel,Bangalore,Water Bottle,home & kitchen,5,₹332.50,10,1496.25,debit card,cancelled,rahul.patel41@example.com
+ORD-10213,19/06/2025,Ananya Patel,Kolkata,Water Bottle,HOME & KITCHEN,3,350.00,10,945.0,CASH,CANCELLED,
+ORD-10214,10-25-2025,Varun Reddy,Bengaluru,Wireless Mouse,Electronics,5,617.50,15,2624.38,net banking,cancelled,varun.reddy76@example.com
+ORD-10215,16/02/2025,Ishita Rao,Chennai,Cotton T-Shirt,fashion,5,658.90,15,"₹2,800.33",CASH,Pending,ishita.rao46@example.com
+ORD-10216,2025-07-09,Aarav Patel,Vijayawada,Ball Pen Pack,STATIONERY,1,₹120.00,0,120.0,credit card,DELIVERED,
+ORD-10217,07-12-2025,Neha Rao,Jaipur,Desk Lamp,home & kitchen,5 pcs,₹950.00,15,4037.5,cash,PENDING,neha.rao78@example.com
+ORD-10218,02-09-2025,Aarav Singh,Chennai,Cotton T-Shirt,Fashion,2,599.00,0,1198.0,net banking,Pending,aarav.singh62@example.com
+ORD-10219,05/05/2025,Sneha Patel,Jaipur,Notebook,Stationery,4,76.00,15,258.4,UPI,shipped,sneha.patel73@example.com
+ORD-10220,11-07-2025,Rahul Sharma,Pune,USB-C Cable,ELECTRONICS,2,262.50,0,525.0,Cash,cancelled,rahul.sharma59@example.com
+ORD-10221,2025-03-09,Priya Das,bangalore,Ball Pen Pack,stationery,4,126.00,0,504.0,upi,delivered,priya.das97@example.com
+ORD-10222,01-01-2025,Diya Reddy,Vijayawada,Notebook,Stationery,5,88.00,10,396.0,CASH,returned,diya.reddy98@example.com
+ORD-10223,2025-09-02,Neha Das,bangalore,Running Shoes,fashion,2,1800.00,5,3420.0,,DELIVERED,neha.das27@example.com
+ORD-10224,07-Aug-2025, Ishita Gupta ,Kolkata,Coffee Mug,home & kitchen,1,220.00,5,209.0,NET BANKING,PENDING,ishita.gupta62@example.com
+ORD-10225,2025-03-02,Kiran Rao,Jaipur,Coffee Mug,Home & Kitchen,4,220.00,0,880.0,credit card,cancelled,kiran.rao1@example.com
+ORD-10226,02-15-2025,Sanjay Reddy,CHENNAI,Cotton T-Shirt,Fashion,5,628.95,0,3144.75,UPI,pending,sanjay.reddy23@example.com
+ORD-10227,27/05/2025,Rahul Nair,Vijayawada,Wireless Mouse,electronics,2,₹715.00,15,"₹1,215.50",CREDIT CARD,Delivered,rahul.nair52@example.com
+ORD-10228,08/01/2025,Meera Verma,Kolkata,Bluetooth Speaker,electronics,2,1595.00,15,2711.5,UPI,delivered,meera.verma1@example.com
+ORD-10229,07-Feb-2025,Kiran Kumar,Kolkata,Desk Lamp,home & kitchen,1,1045.00,5,992.75,NET BANKING,PENDING,kiran.kumar59@example.com
+ORD-10230,13/05/2025,Rahul Nair,Jaipur,Wireless Mouse,ELECTRONICS,4,₹617.50,0,2470.0,upi,CANCELLED,rahul.nair96@example.com
+ORD-10231,10/06/2025,Neha Gupta,Bangalore,Desk Lamp,Home & Kitchen,2 pcs,₹997.50,15,1695.75,DEBIT CARD,shipped,neha.gupta27@example.com
+ORD-10232,02-24-2025,Ananya Patel,Mumbai,Bluetooth Speaker,electronics,3,"1,450",10,3915.0,upi,Delivered,
+ORD-10233,27-Sep-2025,Kiran Verma,Mumbai,Bluetooth Speaker,electronics,2,1377.50,15%,"₹2,341.75",cash,CANCELLED,kiran.verma87@example.com
+ORD-10234,10-Nov-2025,Ananya Verma,Jaipur,USB-C Cable,Electronics,3 pcs,250.00,15,637.5,debit card,SHIPPED,ananya.verma52@example.com
+ORD-10235,28/04/2025,Kiran Nair,chennai,Bluetooth Speaker,ELECTRONICS,2,1595.00,0,3190.0,UPI,PENDING,kiran.nair81@example.com
+ORD-10236,10-15-2025,Vikram Singh,Delhi,Cotton T-Shirt,fashion,3,599,10,"₹1,617.30",Net Banking,Delivered,vikram.singh72@example.com
+ORD-10237,29-Jun-2025,Varun Rao,Delhi,Wireless Mouse,ELECTRONICS,4,617.50,15,2099.5,net banking,SHIPPED,varun.rao19@example.com
+ORD-10238,27-Jul-2025,Neha Kumar,Delhi,Running Shoes,Fashion,5,1980.00,0,9900.0,upi,DELIVERED,neha.kumar96@example.com
+ORD-10239,2025-01-12,Priya Singh,Vijayawada,Running Shoes,Fashion,2,"₹1,800.00",5,3420.0,credit card,Shipped,priya.singh98@example.com
+ORD-10240,07-19-2025,Diya Reddy,Pune,Bluetooth Speaker,ELECTRONICS,2,1377.50,0,2755.0,Debit Card,shipped,diya.reddy70@example.com
+ORD-10241,01-Apr-2025,Varun Rao,visakhapatnam,Cotton T-Shirt,fashion,2,658.90,10,1186.02,NET BANKING,returned,varun.rao57@example.com
+ORD-10242,2025-01-06,Kiran Gupta,Kolkata,Water Bottle,HOME & KITCHEN,2,350,0,700.0,UPI,RETURNED,kiran.gupta77@example.com
+ORD-10243,15/10/2025,Ananya Sharma,Visakhapatnam,Coffee Mug,home & kitchen,2,231.00,0,462.0,CASH,cancelled,ananya.sharma79@example.com
+ORD-10244,2025-04-07,Sanjay Rao,Pune,Desk Lamp,Home & Kitchen,3,997.50,0,"₹2,992.50",upi,shipped,sanjay.rao3@example.com
+ORD-10245,2025-01-05,Rohan Reddy,Pune,Water Bottle,HOME & KITCHEN,2,367.50,0,735.0,credit card,Delivered,rohan.reddy19@example.com
+ORD-10246,03/04/2025,Aarav Rao,Kolkata,USB-C Cable,Electronics,5,262.50,10,1181.25,Credit Card,pending,aarav.rao67@example.com
+ORD-10247,2025-03-23,Rahul Patel,Vijayawada,Running Shoes,FASHION,3,1800.00,15,4590.0,UPI,RETURNED,rahul.patel2@example.com
+ORD-10248,2025-01-05,Rohan Rao,Jaipur,USB-C Cable,ELECTRONICS,4,₹250.00,10,900.0,UPI,Returned,rohan.rao90@example.com
+ORD-10249,10-13-2025,Vikram Reddy,Chennai,Cotton T-Shirt,fashion,2,599.00,0,1198.0,debit card,CANCELLED,vikram.reddy73@example.com
+ORD-10250,03/11/2025,Rohan Singh,Delhi,Coffee Mug,HOME & KITCHEN,4,220.00,0,880.0,net banking,SHIPPED,rohan.singh47@example.com
+ORD-10251,2025-07-18,Sanjay Das,Mumbai,Coffee Mug,home & kitchen,1,242.00,10,217.8,credit card,RETURNED,sanjay.das5@example.com
+ORD-10252,20/10/2025,Ananya Reddy,Vijayawada,Ball Pen Pack,Stationery,1,₹114.00,15,96.9,Cash,CANCELLED,ananya.reddy11@example.com
+ORD-10253,2025-01-30,Sneha Sharma,Delhi,Desk Lamp,home & kitchen,4,₹950.00,15,3230.0,,Pending,sneha.sharma25@example.com
+ORD-10254,13-Oct-2025,Ananya Singh,Mumbai,Bluetooth Speaker,electronics,2,1595.00,15,"₹2,711.50",CASH,DELIVERED,ananya.singh69@example.com
+ORD-10255,10-Jul-2025,Priya Nair,Delhi,Coffee Mug,home & kitchen,5,220.00,5,1045.0,Cash,cancelled,priya.nair93@example.com
+ORD-10256,04/06/2025,Aarav Rao,Jaipur,Wireless Mouse,ELECTRONICS,5,650.00,0,3250.0,UPI,Pending,aarav.rao20@example.com
+ORD-10257,2025-05-12,Rohan Rao,Delhi,Bluetooth Speaker,electronics,2,1450.00,15,2465.0,DEBIT CARD,Delivered,rohan.rao94@example.com
+ORD-10258,2025-06-28,Sanjay Das,Kolkata,USB-C Cable,electronics,1 pcs,250.00,0,₹250.00,CASH,cancelled,sanjay.das42@example.com
+ORD-10259,01-Nov-2025,Vikram Patel,Chennai,Wireless Mouse,ELECTRONICS,4,682.50,0,2730.0,net banking,RETURNED,vikram.patel56@example.com
+ORD-10260,09-07-2025,Sanjay Kumar,chennai,Cotton T-Shirt,fashion,5,₹599.00,0,2995.0,CASH,returned,sanjay.kumar15@example.com
+ORD-10261,14/06/2025,Rahul Verma,Kolkata,Coffee Mug,Home & Kitchen,3,220.00,0,660.0,DEBIT CARD,RETURNED,rahul.verma97@example.com
+ORD-10262,03-17-2025,Ishita Reddy,bangalore,Wireless Mouse,Electronics,2,715.00,5,1358.5,debit card,DELIVERED,ishita.reddy19@example.com
+ORD-10263,05-11-2025,Ishita Sharma,Kolkata,Bluetooth Speaker,electronics,5,1377.50,5,6543.12,credit card,delivered,ishita.sharma47@example.com
+ORD-10264,2025-07-14,Neha Reddy,HYDERABAD,Water Bottle,home & kitchen,4,350.00,5,1330.0,Net Banking,delivered,neha.reddy40@example.com
+ORD-10265,06-30-2025,Meera Nair,Kolkata,Notebook,Stationery,1,80,0,₹80.00,debit card,pending,
+ORD-10266,17/11/2025,Rahul Kumar,bangalore,Running Shoes,Fashion,5 pcs,1980.00,0,9900.0,credit card,CANCELLED,
+ORD-10267,03-16-2025,Neha Kumar,Pune,Desk Lamp,home & kitchen,2,998,5,1895.25,NET BANKING,shipped,neha.kumar53@example.com
+ORD-10268,03-09-2025, Kiran Nair ,Pune,Notebook,stationery,2,₹76.00,15,129.2,CREDIT CARD,delivered,kiran.nair18@example.com
+ORD-10269,09-Sep-2025,Vikram Das,Vijayawada,Coffee Mug,Home & Kitchen,2,₹231.00,0,462.0,cash,Shipped,vikram.das26@example.com
+ORD-10270,2025-09-08,Sanjay Patel,Bangalore,Notebook,STATIONERY,4,88.00,0,352.0,DEBIT CARD,Cancelled,sanjay.patel6@example.com
+ORD-10271,10-13-2025,Varun Patel,Visakhapatnam,Desk Lamp,HOME & KITCHEN,4,902.50,0,"₹3,610.00",cash,RETURNED,
+ORD-10272,27/02/2025,Varun Kumar,Vijayawada,Cotton T-Shirt,FASHION,1,₹658.90,15,560.07,credit card,RETURNED,varun.kumar42@example.com
+ORD-10273,2025-11-21,Ishita Kumar,bangalore,USB-C Cable,ELECTRONICS,1,₹262.50,15,223.12,DEBIT CARD,delivered,ishita.kumar73@example.com
+ORD-10274,2025-08-03,Neha Kumar,,Notebook,stationery,2,76.00,10,136.8,Debit Card,Pending,neha.kumar70@example.com
+ORD-10275,29/10/2025,Sanjay Sharma,Jaipur,Cotton T-Shirt,Fashion,2,599.00,10,1078.2,CASH,cancelled,sanjay.sharma84@example.com
+ORD-10276,02/06/2025,Meera Sharma,Chennai,Wireless Mouse,ELECTRONICS,5,715.00,0,3575.0,Debit Card,Delivered,
+ORD-10277,14/07/2025,Varun Sharma,Bengaluru,Water Bottle,HOME & KITCHEN,3,350.00,15,892.5,UPI,CANCELLED,varun.sharma14@example.com
+ORD-10278,07-Aug-2025,Priya Singh,bangalore,Cotton T-Shirt,fashion,5 pcs,599.00,5,2845.25,net banking,pending,priya.singh79@example.com
+ORD-10279,08-27-2025,Ananya Rao,Mumbai,Wireless Mouse,ELECTRONICS,1,617.50,15,524.88,upi,Shipped,ananya.rao39@example.com
+ORD-10280,2025-06-24,Vikram Singh,Delhi,Wireless Mouse,Electronics,1,650.00,15,552.5,cash,Returned,
+ORD-10281,24/09/2025,Sneha Singh,Delhi,Cotton T-Shirt,Fashion,,569.05,5%,"₹2,162.39",DEBIT CARD,returned,sneha.singh49@example.com
+ORD-10282,04-06-2025,Rahul Singh,chennai,Bluetooth Speaker,ELECTRONICS,5,"₹1,522.50",5,7231.88,Net Banking,delivered,rahul.singh28@example.com
+ORD-10283,04-14-2025,Vikram Rao,Chennai,USB-C Cable,ELECTRONICS,,237.50,15,605.62,UPI,cancelled,vikram.rao67@example.com
+ORD-10284,09-25-2025,Rahul Kumar,Mumbai,Wireless Mouse,electronics,4,682.50,5,2593.5,UPI,delivered,rahul.kumar82@example.com
+ORD-10285,2025-05-22,Varun Patel,,Ball Pen Pack,STATIONERY,2,₹120.00,10,216.0,Net Banking,Pending,varun.patel41@example.com
+ORD-10286,06-Feb-2025,Kiran Kumar,Pune,Bluetooth Speaker,Electronics,2,1450.00,5,"₹2,755.00",,Returned,kiran.kumar76@example.com
+ORD-10287,12-Apr-2025,Rahul Nair,Jaipur,Coffee Mug,Home & Kitchen,3,220.00,10,594.0,net banking,delivered,rahul.nair79@example.com
+ORD-10288,21/08/2025,Kiran Gupta,Kolkata,Notebook,Stationery,3,₹80.00,0,240.0,cash,DELIVERED,kiran.gupta92@example.com
+ORD-10289,30-Sep-2025,Sanjay Reddy,Delhi,Desk Lamp,Home & Kitchen,1,950.00,15,807.5,Cash,cancelled,sanjay.reddy44@example.com
+ORD-10290,28-Feb-2025,Vikram Patel,CHENNAI,USB-C Cable,electronics,5,262.50,10,"₹1,181.25",net banking,Returned,vikram.patel8@example.com
+ORD-10291,03-18-2025,Diya Patel,CHENNAI,Bluetooth Speaker,electronics,1,1450.00,5,1377.5,cash,returned,diya.patel92@example.com
+ORD-10292,09-19-2025,Varun Gupta,Bengaluru,Bluetooth Speaker,ELECTRONICS,1,"1,595",5,"₹1,515.25",Cash,shipped,varun.gupta90@example.com
+ORD-10293,11/08/2025,Priya Verma,Delhi,Running Shoes,Fashion,4,"1,890",0,"₹7,560.00",NET BANKING,Shipped,priya.verma3@example.com
+ORD-10294,25/11/2025,Rohan Nair,Kolkata,Notebook,stationery,1,80.00,15%,68.0,,Cancelled,rohan.nair64@example.com
+ORD-10295,10-23-2025,Neha Patel,visakhapatnam,Water Bottle,HOME & KITCHEN,4,385.00,0,"₹1,540.00",debit card,delivered,neha.patel79@example.com
+ORD-10296,06-09-2025,Diya Patel,Vijayawada,USB-C Cable,ELECTRONICS,5 pcs,275.00,5%,1306.25,NET BANKING,DELIVERED,
+ORD-10297,10-24-2025,Ishita Rao,Jaipur,Water Bottle,home & kitchen,1,₹367.50,0,367.5,Credit Card,returned,ishita.rao36@example.com
+ORD-10298,2025-10-30,Neha Rao,Hyderabad,USB-C Cable,ELECTRONICS,5,250,5,1187.5,Credit Card,cancelled,neha.rao20@example.com
+ORD-10299,23-Nov-2025,Neha Nair,Kolkata,Running Shoes,Fashion,2,"₹1,890.00",15,"₹3,213.00",credit card,shipped,neha.nair97@example.com
+ORD-10300,05-15-2025,Varun Singh,Mumbai,Running Shoes,FASHION,4,1890.00,10,"₹6,804.00",credit card,RETURNED,varun.singh84@example.com
+ORD-10301,05-11-2025,Neha Rao,Delhi,Water Bottle,home & kitchen,3,332.50,10,897.75,NET BANKING,cancelled,neha.rao9@example.com
+ORD-10302,2025-06-29,Aarav Verma,Bengaluru,Desk Lamp,Home & Kitchen,1,997.50,5,947.62,CREDIT CARD,Pending,aarav.verma78@example.com
+ORD-10303,2025-05-10,Rohan Verma,Jaipur,Notebook,STATIONERY,1 pcs,80.00,0,₹80.00,DEBIT CARD,CANCELLED,
+ORD-10304,2025-02-05,Meera Sharma,Pune,Water Bottle,Home & Kitchen,2,367.50,15,624.75,cash,shipped,meera.sharma14@example.com
+ORD-10305,10-Jan-2025,Aarav Reddy,Bengaluru,Bluetooth Speaker,electronics,3,1522.50,0,"₹4,567.50",cash,SHIPPED,aarav.reddy94@example.com
+ORD-10306,09-04-2025,Sanjay Reddy,Vizag,Ball Pen Pack,STATIONERY,1,126,15,₹107.10,upi,returned,sanjay.reddy99@example.com
+ORD-10307,08/04/2025,Kiran Patel,chennai,Desk Lamp,home & kitchen,1,997.50,0,₹997.50,debit card,CANCELLED,kiran.patel31@example.com
+ORD-10308,01-Oct-2025,Sneha Verma,Bangalore,Desk Lamp,Home & Kitchen,3,₹997.50,0,2992.5,CASH,DELIVERED,sneha.verma69@example.com
+ORD-10309,09-08-2025,Rohan Das,Mumbai,USB-C Cable,Electronics,1,₹250.00,15,₹212.50,UPI,cancelled,rohan.das79@example.com
+ORD-10310,01/11/2025,Rohan Das,Bengaluru,USB-C Cable,ELECTRONICS,1,262,0,262.5,NET BANKING,SHIPPED,rohan.das28@example.com
+ORD-10311,03/03/2025,Sanjay Sharma,Jaipur,Notebook,stationery,3,₹76.00,10,205.2,DEBIT CARD,SHIPPED,sanjay.sharma79@example.com
+ORD-10312,04-Jan-2025,Arjun Kumar,HYDERABAD,Cotton T-Shirt,FASHION,1,₹569.05,15,483.69,credit card,delivered,arjun.kumar79@example.com
+ORD-10313,15/02/2025,Ishita Sharma,Jaipur,Notebook,stationery,4,88.00,10,316.8,Debit Card,Pending,ishita.sharma27@example.com
+ORD-10314,12-Sep-2025,Kiran Sharma,Mumbai,USB-C Cable,electronics,2,262.50,0,525.0,credit card, SHIPPED ,kiran.sharma69@example.com
+ORD-10315,06/02/2025,Rohan Kumar,hyderabad,Cotton T-Shirt,FASHION,5,569.05,15,"₹2,418.46",Credit Card,CANCELLED,rohan.kumar26@example.com
+ORD-10316,01-28-2025,Arjun Patel,bangalore,Cotton T-Shirt,FASHION,5,628.95,0,3144.75,,Shipped,arjun.patel89@example.com
+ORD-10317,23/08/2025,Priya Sharma,Pune,Notebook,STATIONERY,1,84.00,5,₹79.80,Cash,shipped,priya.sharma63@example.com
+ORD-10318,2025-01-08,Neha Patel,Jaipur,Cotton T-Shirt,FASHION,4,599.00,0,2396.0,,shipped,neha.patel61@example.com
+ORD-10319,03/09/2025,Ishita Singh,Hyderabad,Running Shoes,Fashion,,1890.00,10,8505.0,UPI,cancelled,ishita.singh62@example.com
+ORD-10320,13-Jan-2025,Rahul Rao,chennai,Cotton T-Shirt,FASHION,5,658.90,0,3294.5,cash,Cancelled,rahul.rao5@example.com
+ORD-10321,2025-04-17,Kiran Verma,Pune,Bluetooth Speaker,electronics,5,"₹1,595.00",5,7576.25,upi,returned,kiran.verma72@example.com
+ORD-10322,03-May-2025,,visakhapatnam,Ball Pen Pack,stationery,2,120.00,10,216.0,Net Banking,delivered,ishita.reddy45@example.com
+ORD-10323,30-Sep-2025,Sneha Nair,visakhapatnam,Desk Lamp,HOME & KITCHEN,1,997.50,10,897.75,NET BANKING,pending,sneha.nair23@example.com
+ORD-10324,17-Mar-2025,Kiran Reddy,bangalore,Notebook,stationery,3,76,0,228.0,,Shipped,kiran.reddy38@example.com
+ORD-10325,07-30-2025,Ananya Reddy,,Ball Pen Pack,stationery,5,120.00,5,570.0,NET BANKING,pending,ananya.reddy62@example.com
+ORD-10326,22/08/2025,Meera Rao,hyderabad,Notebook,stationery,3 pcs,,0,240.0,Credit Card,RETURNED,meera.rao41@example.com
+ORD-10327,2025-04-16,Priya Kumar,Vijayawada,Water Bottle,Home & Kitchen,3,₹350.00,5,997.5,net banking,DELIVERED,priya.kumar19@example.com
+ORD-10328,19-Jun-2025,Sneha Gupta,chennai,Wireless Mouse,electronics,5,715.00,5,"₹3,396.25",DEBIT CARD,Cancelled,sneha.gupta71@example.com
+ORD-10329,08-17-2025,Diya Rao,Hyderabad,Running Shoes,fashion,5,"₹1,800.00",5,8550.0,Debit Card,delivered,diya.rao58@example.com
+ORD-10330,06-12-2025,Rahul Reddy,Visakhapatnam,Running Shoes,fashion,2,1890.00,15,3213.0,net banking,RETURNED,rahul.reddy58@example.com
+ORD-10331,08-15-2025, Neha Singh ,bangalore,Ball Pen Pack,STATIONERY,4,₹126.00,10,453.6,DEBIT CARD,Shipped,neha.singh97@example.com
+ORD-10332,03-31-2025,Arjun Reddy,Hyderabad,Running Shoes,Fashion,3,"1,890",15,4819.5,net banking,Cancelled,arjun.reddy29@example.com
+ORD-10333,03-05-2025,Aarav Sharma,CHENNAI,Water Bottle,home & kitchen,3,367.50,0,1102.5,Debit Card,cancelled,aarav.sharma34@example.com
+ORD-10334,01-09-2025,Rahul Nair,Bengaluru,Coffee Mug,Home & Kitchen,5,₹242.00,15,"₹1,028.50",debit card,SHIPPED,rahul.nair46@example.com
+ORD-10335,04-10-2025,Aarav Rao,Pune,Desk Lamp,home & kitchen,1,1045.00,15,888.25,credit card,DELIVERED,aarav.rao19@example.com
+ORD-10336,2025-07-30,Aarav Kumar,Visakhapatnam,Water Bottle,Home & Kitchen,3,367.50,0,1102.5,Debit Card,shipped,aarav.kumar15@example.com
+ORD-10337,05/07/2025,Neha Kumar,hyderabad,Cotton T-Shirt,FASHION,3,599.00,15,"₹1,527.45",CREDIT CARD,Cancelled,neha.kumar27@example.com
+ORD-10338,09-05-2025,Rohan Reddy,Kolkata,USB-C Cable,Electronics,1,238,0,₹237.50,CASH,delivered,rohan.reddy16@example.com
+ORD-10339,2025-06-29,Varun Das,Mumbai,Bluetooth Speaker,electronics,2,1450.00,0,2900.0,upi,DELIVERED,varun.das2@example.com
+ORD-10340,03-Jan-2025,Vikram Patel,Mumbai,Water Bottle,HOME & KITCHEN,2,385.00,15,654.5,UPI,shipped,vikram.patel53@example.com
+ORD-10341,03-11-2025,Diya Gupta,,Cotton T-Shirt,fashion,1,₹658.90,5,625.96,Cash,Pending,diya.gupta29@example.com
+ORD-10342,01-Sep-2025,Vikram Verma,Pune,Running Shoes,fashion,2,1710.00,0,"₹3,420.00",debit card,Shipped,vikram.verma95@example.com
+ORD-10343,13-Apr-2025,Varun Kumar,Bengaluru,Coffee Mug,HOME & KITCHEN,2,220.00,0,440.0,net banking, cancelled ,varun.kumar52@example.com
+ORD-10344,2025-03-04,Sneha Singh,Pune,Notebook,stationery,4,₹76.00,10,₹273.60,Debit Card,Cancelled,sneha.singh87@example.com
+ORD-10345,2025-02-09,Meera Kumar,Pune,Bluetooth Speaker,ELECTRONICS,5,1377.50,10%,6198.75,net banking, cancelled ,meera.kumar56@example.com
+ORD-10346,08-15-2025,Varun Reddy,Kolkata,Cotton T-Shirt,fashion,3,₹628.95,0,1886.85,cash,delivered,varun.reddy15@example.com
+ORD-10347,09-01-2025,Priya Nair,Visakhapatnam,Desk Lamp,HOME & KITCHEN,5,997.50,15%,4239.38,net banking,SHIPPED,priya.nair6@example.com
+ORD-10348,2025-07-14,Rohan Gupta,Delhi,Bluetooth Speaker,ELECTRONICS,1,"₹1,450.00",5,1377.5,UPI,CANCELLED,rohan.gupta40@example.com
+ORD-10349,20-Jan-2025,Diya Gupta,chennai,Wireless Mouse,ELECTRONICS,5,650,15,2762.5,Cash,CANCELLED,diya.gupta63@example.com
+ORD-10350,03-27-2025,Diya Patel,Delhi,Cotton T-Shirt,Fashion,,599,5,2845.25,NET BANKING,PENDING,diya.patel74@example.com
+ORD-10351,31-Oct-2025,Arjun Patel,Jaipur,USB-C Cable,ELECTRONICS,5,237.50,0,1187.5,debit card,Pending,
+ORD-10352,03-Apr-2025,Arjun Rao,Jaipur,Desk Lamp,Home & Kitchen,4 pcs,1045.00,0,4180.0,UPI,returned,arjun.rao8@example.com
+ORD-10353,19/03/2025,Vikram Patel,Delhi,Cotton T-Shirt,Fashion,2,599.00,10,"₹1,078.20",Debit Card,cancelled,vikram.patel25@example.com
+ORD-10354,2025-08-12,Aarav Patel,Pune,Cotton T-Shirt,FASHION,4,658.90,0,"₹2,635.60",Cash,Delivered,aarav.patel3@example.com
+ORD-10355,07-28-2025,Aarav Reddy,Delhi,Bluetooth Speaker,Electronics,3,1377.50,10,3719.25,DEBIT CARD,Delivered,aarav.reddy77@example.com
+ORD-10356,2025-08-05,Diya Gupta,Delhi,Bluetooth Speaker,Electronics,4,1450.00,0,5800.0,credit card,SHIPPED,
+ORD-10357,06-07-2025,Ananya Rao,chennai,Coffee Mug,home & kitchen,4 pcs,220.00,0,880.0,UPI,Returned,ananya.rao69@example.com
+ORD-10358,2025-05-11,Neha Patel,Vijayawada,Running Shoes,Fashion,1,1890.00,0,1890.0,debit card,Delivered,
+ORD-10359,14/05/2025,Sneha Verma,Delhi,Running Shoes,fashion,1,1800.00,5,"₹1,710.00",NET BANKING,delivered,sneha.verma18@example.com
+ORD-10360,02-12-2025,Aarav Verma,Mumbai,Water Bottle,home & kitchen,,385.00,0,1155.0,upi,shipped,aarav.verma42@example.com
+ORD-10361,04/04/2025,Sanjay Rao,Mumbai,USB-C Cable,Electronics,4,250,15,850.0,CASH,Cancelled,sanjay.rao7@example.com
+ORD-10362,2025-02-15,Arjun Das,Kolkata,Bluetooth Speaker,Electronics,3,1450.00,15,3697.5,DEBIT CARD,shipped,arjun.das35@example.com
+ORD-10363,04/11/2025,Kiran Nair,Kolkata,Notebook,Stationery,4,80.00,0,320.0,Credit Card,PENDING,kiran.nair59@example.com
+ORD-10364,2025-04-19,Diya Sharma,Vijayawada,notebook,Stationery,3,84.00,15,214.2,CASH,Cancelled,
+ORD-10365,10-25-2025,Kiran Verma,Delhi,Notebook,STATIONERY,5,76.00,0,380.0,Credit Card,PENDING,kiran.verma36@example.com
+ORD-10366,16-May-2025,Ishita Gupta,Kolkata,Water Bottle,HOME & KITCHEN,3,₹385.00,10,1039.5,net banking,pending,ishita.gupta30@example.com
+ORD-10367,2025-08-12,Rohan Sharma,Vijayawada,Water Bottle,HOME & KITCHEN,2,368,0,735.0,UPI, cancelled ,rohan.sharma37@example.com
+ORD-10368,04-19-2025, Rohan Kumar ,visakhapatnam,Water Bottle,Home & Kitchen,5,385.00,15,1636.25,Net Banking,DELIVERED,rohan.kumar51@example.com
+ORD-10369,02-11-2025,Meera Das,bangalore,Coffee Mug,HOME & KITCHEN,2,209.00,10,376.2,CASH,cancelled,meera.das73@example.com
+ORD-10370,06/02/2025,Rohan Patel,Hyderabad,Water Bottle,HOME & KITCHEN,3,332.50,10,₹897.75,Net Banking,RETURNED,rohan.patel37@example.com
+ORD-10371,08-Jun-2025,Rahul Kumar,bangalore,Water Bottle,Home & Kitchen,4,367.50,5,1396.5,NET BANKING,SHIPPED,rahul.kumar48@example.com
+ORD-10372,2025-09-20,Priya Kumar,Kolkata,Running Shoes,FASHION,1,"₹1,710.00",0,1710.0,DEBIT CARD,cancelled,priya.kumar20@example.com
+ORD-10373,10-19-2025,Rohan Rao,Mumbai,Desk Lamp,home & kitchen,4,₹950.00,0,3800.0,UPI,Returned,
+ORD-10374,07-21-2025,Vikram Sharma,bangalore,Cotton T-Shirt,FASHION,2,599.00,10,1078.2,UPI,DELIVERED,vikram.sharma24@example.com
+ORD-10375,11-Aug-2025,Ananya Kumar,Bangalore,Bluetooth Speaker,Electronics,3,1377.50,0,4132.5,Net Banking,Delivered,ananya.kumar79@example.com
+ORD-10376,08/01/2025,Meera Verma,,USB-C Cable,Electronics,2,250.00,0,500.0,credit card,Delivered,meera.verma19@example.com
+ORD-10377,2025-08-16,Sneha Verma,HYDERABAD,USB-C Cable,electronics,2,250.00,0,500.0,Cash,Cancelled,sneha.verma54@example.com
+ORD-10378,19-Jan-2025,Neha Nair,Jaipur,Bluetooth Speaker,Electronics,5,1450.00,10,"₹6,525.00",Cash,cancelled,neha.nair80@example.com
+ORD-10379,28-May-2025,Rahul Gupta,Vijayawada,Running Shoes,Fashion,1,"1,800",5,1710.0,Credit Card,cancelled,rahul.gupta92@example.com
+ORD-10380,17-Apr-2025,Arjun Verma,Delhi,Cotton T-Shirt,Fashion,2,₹658.90,10,1186.02,Debit Card,Delivered,arjun.verma7@example.com
+ORD-10381,09-15-2025,Aarav Gupta,Pune,Coffee Mug,Home & Kitchen,2,₹220.00,5,418.0,UPI,delivered,aarav.gupta99@example.com
+ORD-10382,2025-02-23, Varun Singh ,Pune,Notebook,Stationery,5,88,10,₹396.00,UPI,cancelled,varun.singh27@example.com
+ORD-10383,13-Sep-2025,Varun Gupta,CHENNAI,Water Bottle,Home & Kitchen,4,385.00,5,1463.0,UPI,Shipped,varun.gupta11@example.com
+ORD-10384,29-Sep-2025,Kiran Gupta,Kolkata,Coffee Mug,HOME & KITCHEN,2 pcs,220.00,0%,440.0,,SHIPPED,kiran.gupta67@example.com
+ORD-10385,11-Aug-2025,Diya Reddy,Delhi,Coffee Mug,home & kitchen,4 pcs,220,0,880.0,UPI,Cancelled,diya.reddy71@example.com
+ORD-10386,28-Sep-2025,Neha Rao,Delhi,Coffee Mug,home & kitchen,1,220.00,10,198.0,NET BANKING,Shipped,neha.rao11@example.com
+ORD-10387,10-04-2025, Aarav Singh ,Delhi,Running Shoes,fashion,2,"₹1,980.00",0,3960.0,DEBIT CARD,SHIPPED,aarav.singh93@example.com
+ORD-10388,18/11/2025,Arjun Singh,Bengaluru,Wireless Mouse,electronics,3,650.00,0,1950.0,net banking,Pending,arjun.singh92@example.com
+ORD-10389,17/06/2025,Priya Kumar,Kolkata,Desk Lamp,HOME & KITCHEN,2,902.50,0,"₹1,805.00",,Returned,priya.kumar48@example.com
+ORD-10390,22-Jul-2025,Rahul Singh,Kolkata,Bluetooth Speaker,ELECTRONICS,5,1595.00,10,7177.5,debit card,returned,rahul.singh91@example.com
+ORD-10391,01-17-2025,Vikram Singh,Bengaluru,Ball Pen Pack,stationery,4,126.00,5,₹478.80,Credit Card,RETURNED,vikram.singh38@example.com
+ORD-10392,01-25-2025,Sneha Sharma,Chennai,Notebook,stationery,5,84,0,420.0,Debit Card,PENDING,sneha.sharma49@example.com
+ORD-10393,2025-08-19,Sneha Das,Chennai,Notebook,stationery,5,₹84.00,5,399.0,CASH,shipped,sneha.das95@example.com
+ORD-10394,2025-10-15,Kiran Reddy,Chennai,Wireless Mouse,electronics,5,650.00,0,3250.0,UPI,returned,kiran.reddy24@example.com
+ORD-10395,13-Feb-2025,Aarav Rao,Mumbai,Ball Pen Pack,stationery,5,₹126.00,5,598.5,net banking,Returned,
+ORD-10396,27/05/2025,Kiran Reddy,Bengaluru,USB-C Cable,Electronics,5,₹250.00,5,1187.5,credit card,SHIPPED,kiran.reddy50@example.com
+ORD-10397,2025-07-12,Diya Gupta,Chennai,Running Shoes,fashion,3,1800.00,0,"₹5,400.00",UPI,delivered,diya.gupta9@example.com
+ORD-10398,11/10/2025,Sneha Sharma,Kolkata,Ball Pen Pack,STATIONERY,1,120.00,0,120.0,net banking,delivered,sneha.sharma32@example.com
+ORD-10399,26/08/2025,Vikram Verma,Visakhapatnam,Cotton T-Shirt,Fashion,1,569.05,0,569.05,net banking,PENDING,vikram.verma6@example.com
+ORD-10400,07-22-2025,Rohan Singh,Jaipur,USB-C Cable,ELECTRONICS,3,238,15,605.62,UPI,Shipped,rohan.singh35@example.com
+ORD-10401,18-Jun-2025,Ananya Gupta,Delhi,Ball Pen Pack,Stationery,4,132.00,0,528.0,UPI,Shipped,ananya.gupta84@example.com
+ORD-10402,2025-06-30,Rahul Reddy,Vizag,Wireless Mouse,Electronics,4,617.50,5,"₹2,346.50",Cash,returned,rahul.reddy91@example.com
+ORD-10403,30-Apr-2025,Meera Patel,Bangalore,Bluetooth Speaker,ELECTRONICS,3,"₹1,450.00",0,4350.0,CASH,pending,meera.patel65@example.com
+ORD-10404,10-17-2025,Sneha Kumar,Visakhapatnam,Ball Pen Pack,stationery,5,132.00,15,561.0,Credit Card,Delivered,sneha.kumar89@example.com
+ORD-10405,02/01/2025,Rahul Singh,Jaipur,Water Bottle,HOME & KITCHEN,5,367.50,5,1745.62,Cash,DELIVERED,rahul.singh69@example.com
+ORD-10406,2025-02-11,Sneha Gupta,hyderabad,Running Shoes,FASHION,2,1800.00,0,3600.0,Net Banking,Delivered,sneha.gupta76@example.com
+ORD-10407,2025-05-03,Sanjay Gupta,Pune,Ball Pen Pack,Stationery,1,₹126.00,5,119.7,DEBIT CARD,delivered,sanjay.gupta5@example.com
+ORD-10408,29-Jan-2025,Arjun Gupta,Bengaluru,Notebook,Stationery,1,84.00,10,₹75.60,Debit Card,returned,arjun.gupta85@example.com
+ORD-10409,2025-11-14,Priya Sharma,Vijayawada,Running Shoes,FASHION,4,"₹1,890.00",5,"₹7,182.00",net banking,delivered,priya.sharma74@example.com
+ORD-10410,11-14-2025,Rohan Singh,Pune,Coffee Mug,Home & Kitchen,4,231,0,924.0,Cash,Shipped,rohan.singh19@example.com
+ORD-10411,08/07/2025,Rohan Nair,Pune,Bluetooth Speaker,Electronics,3,1450.00,15,3697.5,UPI,Returned,rohan.nair9@example.com
+ORD-10412,2025-10-24,Meera Patel,Vijayawada,Cotton T-Shirt,FASHION,5,599,15,2545.75,Net Banking,PENDING,meera.patel60@example.com
+ORD-10413,16/04/2025,Priya Patel,,Cotton T-Shirt,Fashion,3,₹628.95,0,1886.85,cash,Shipped,priya.patel47@example.com
+ORD-10414,23/04/2025,Aarav Sharma,Mumbai,Ball Pen Pack,Stationery,3,120.00,5,342.0,Debit Card,Shipped,aarav.sharma15@example.com
+ORD-10415,10-Jul-2025,Meera Patel,Pune,Cotton T-Shirt,fashion,2,599.00,15,"₹1,018.30",Credit Card,Returned,meera.patel55@example.com
+ORD-10416,02/10/2025,Rahul Patel,Hyderabad,Bluetooth Speaker,Electronics,5,"1,450",5,6887.5,debit card,shipped,rahul.patel85@example.com
+ORD-10417,11-Jul-2025,Priya Reddy,Chennai,Desk Lamp,HOME & KITCHEN,4,"1,045",10,3762.0,cash,returned,priya.reddy84@example.com
+ORD-10418,07-22-2025,Aarav Patel,Mumbai,Ball Pen Pack,stationery,4,₹120.00,10,432.0,credit card,Pending,aarav.patel75@example.com
+ORD-10419,2025-08-19,Aarav Nair,Vizag,Bluetooth Speaker,ELECTRONICS,3,"₹1,522.50",10,4110.75,cash,CANCELLED,aarav.nair65@example.com
+ORD-10420,03-02-2025,Vikram Singh,bangalore,Water Bottle,Home & Kitchen,,332.50,0,665.0,UPI,PENDING,vikram.singh18@example.com
+ORD-10421,27/06/2025,Neha Singh,Pune,Wireless Mouse,ELECTRONICS,3 pcs,650,15,1657.5,CASH,cancelled,neha.singh71@example.com
+ORD-10422,2025-04-07,Sanjay Nair,Vijayawada,Coffee Mug,HOME & KITCHEN,1,220.00,0,220.0,Cash,cancelled,sanjay.nair46@example.com
+ORD-10423,03-Jun-2025,Meera Patel,Kolkata,Running Shoes,Fashion,4,"1,980",0,7920.0,debit card,Returned,meera.patel51@example.com
+ORD-10424,18-Jun-2025,Diya Singh,Kolkata,Ball Pen Pack,Stationery,4,₹114.00,5,433.2,,Cancelled,diya.singh50@example.com
+ORD-10425,2025-08-21,Kiran Patel,Mumbai,Water Bottle,Home & Kitchen,5,332.50,15,1413.12,upi,PENDING,kiran.patel27@example.com
+ORD-10426,06-Nov-2025,Rohan Patel,Pune,Running Shoes,fashion,4,"₹1,800.00",15,6120.0,NET BANKING,pending,rohan.patel32@example.com
+ORD-10427,22-Oct-2025,Vikram Gupta,,Cotton T-Shirt,FASHION,4,629,5,2390.01,UPI,delivered,vikram.gupta94@example.com
+ORD-10428,21/07/2025,Arjun Nair,Kolkata,Notebook,stationery,5,₹76.00,0,380.0,upi,shipped,arjun.nair98@example.com
+ORD-10429,16-Jun-2025,Vikram Reddy,Delhi,USB-C Cable,Electronics,1,₹275.00,0,275.0,Cash,cancelled,vikram.reddy25@example.com
+ORD-10430,17/06/2025,,Hyderabad,Water Bottle,Home & Kitchen,1,350.00,10%,315.0,CASH,cancelled,arjun.sharma13@example.com
+ORD-10431,2025-02-09,Rohan Rao,Bangalore,Desk Lamp,HOME & KITCHEN,4,950.00,0,3800.0,UPI,Pending,rohan.rao83@example.com
+ORD-10432,2025-11-03,Rahul Reddy,Kolkata,Water Bottle,Home & Kitchen,4,₹332.50,10,"₹1,197.00",UPI, DELIVERED ,rahul.reddy86@example.com
+ORD-10433,01/08/2025,Diya Patel,Bangalore,Notebook,stationery,2,76.00,5,144.4,Net Banking,delivered,diya.patel23@example.com
+ORD-10434,23/08/2025,Aarav Verma,Delhi,Wireless Mouse,Electronics,4,650.00,5,2470.0,Credit Card,Delivered,aarav.verma42@example.com
+ORD-10435,2025-09-04,Rahul Verma,chennai,Coffee Mug,home & kitchen,2,220.00,0,440.0,upi,PENDING,rahul.verma16@example.com
+ORD-10436,31-Jan-2025,Kiran Patel,Kolkata,Ball Pen Pack,Stationery,5,₹114.00,10,513.0,credit card,Pending,kiran.patel36@example.com
+ORD-10437,28-Apr-2025,Meera Sharma,Visakhapatnam,Running Shoes,fashion,3 pcs,1710.00,0,5130.0,DEBIT CARD,Pending,meera.sharma81@example.com
+ORD-10438,21-Nov-2025,Aarav Reddy,Vijayawada,USB-C Cable,Electronics,2,237.50,0,₹475.00,CREDIT CARD,shipped,aarav.reddy32@example.com
+ORD-10439,23-Oct-2025,Arjun Kumar,Jaipur,Ball Pen Pack,Stationery,3,120.00,5,342.0,cash,SHIPPED,arjun.kumar62@example.com
+ORD-10440,03/10/2025,Aarav Verma,Kolkata,USB-C Cable,ELECTRONICS,3,275.00,0,₹825.00,credit card,RETURNED,aarav.verma25@example.com
+ORD-10441,01/08/2025,Aarav Sharma,Vizag,Coffee Mug,HOME & KITCHEN,4,231,10,₹831.60,CASH,pending,aarav.sharma33@example.com
+ORD-10442,17/07/2025,Sanjay Gupta,Vizag,Cotton T-Shirt,Fashion,3,₹569.05,0,1707.15,CASH,SHIPPED,sanjay.gupta88@example.com
+ORD-10443,07-Jan-2025,Rohan Rao,Mumbai,Bluetooth Speaker,electronics,5,"₹1,450.00",10,6525.0,UPI,delivered,rohan.rao69@example.com
+ORD-10444,2025-02-25,Rahul Verma,Jaipur,Water Bottle,home & kitchen,4,332,0,1330.0,NET BANKING,Pending,rahul.verma54@example.com
+ORD-10445,11/07/2025,Vikram Verma,Pune,Running Shoes,Fashion,2,1800.00,0,"₹3,600.00",Credit Card,shipped,
+ORD-10446,02-13-2025,Sneha Das,Bengaluru,Notebook,STATIONERY,1,80.00,5%,₹76.00,CASH,Delivered,sneha.das75@example.com
+ORD-10447,12/07/2025,Sanjay Sharma,Bangalore,Ball Pen Pack,STATIONERY,5,114,5,541.5,NET BANKING,RETURNED,sanjay.sharma49@example.com
+ORD-10448,22-Aug-2025,Priya Sharma,Delhi,Coffee Mug,home & kitchen,1,₹209.00,0,209.0,CASH,SHIPPED,priya.sharma1@example.com
+ORD-10449,2025-08-16,Rahul Gupta,HYDERABAD,Coffee Mug,home & kitchen,1,220,10,198.0,Credit Card,returned,rahul.gupta25@example.com
+ORD-10450,07/03/2025,Ishita Kumar,visakhapatnam,Bluetooth Speaker,electronics,5,1377.50,5,6543.12,Cash,DELIVERED,ishita.kumar85@example.com
+ORD-10451,17-Jun-2025,Ishita Reddy,bangalore,Running Shoes,FASHION,1 pcs,1800.00,0,1800.0,cash,pending,
+ORD-10452,15/07/2025,Varun Das,Jaipur,USB-C Cable,ELECTRONICS,3,₹262.50,0,787.5,net banking,Cancelled,varun.das48@example.com
+ORD-10453,01/02/2025,Rohan Gupta,Kolkata,Bluetooth Speaker,ELECTRONICS,1,1450.00,0%,1450.0,net banking,RETURNED,rohan.gupta59@example.com
+ORD-10454,17-Mar-2025,Meera Kumar,Pune,Ball Pen Pack,stationery,4,126.00,0,504.0,net banking,PENDING,meera.kumar38@example.com
+ORD-10455,26-Apr-2025,,,Coffee Mug,HOME & KITCHEN,2 pcs,₹220.00,10,₹396.00,UPI,SHIPPED,ishita.verma45@example.com
+ORD-10456,05-25-2025,Sanjay Verma,Kolkata,USB-C Cable,Electronics,5,₹250.00,10,1125.0,CREDIT CARD,RETURNED,sanjay.verma18@example.com
+ORD-10457,2025-04-11,Sneha Nair,Pune,Notebook,stationery,2 pcs,80,15,136.0,upi,Pending,sneha.nair7@example.com
+ORD-10458,2025-11-18,Diya Singh,Delhi,Bluetooth Speaker,Electronics,4,1450.00,0,5800.0,cash,SHIPPED,diya.singh84@example.com
+ORD-10459,01/03/2025,Arjun Rao,Vijayawada,Coffee Mug,Home & Kitchen,1 pcs,209.00,10,₹188.10,UPI,delivered,arjun.rao90@example.com
+ORD-10460,2025-02-02,Arjun Rao,Jaipur,Notebook,STATIONERY,1,80.00,10,72.0,NET BANKING,shipped,arjun.rao85@example.com
+ORD-10461,2025-10-12,Varun Reddy,Chennai,Bluetooth Speaker,Electronics,2,"₹1,377.50",0,2755.0,Cash,pending,
+ORD-10462,06-03-2025,Meera Singh,chennai,Running Shoes,fashion,1,1800.00,5,1710.0,UPI,RETURNED,meera.singh89@example.com
+ORD-10463,03-Jun-2025,Diya Sharma,Mumbai,Wireless Mouse,electronics,2,650.00,15,1105.0,credit card,SHIPPED,diya.sharma59@example.com
+ORD-10464,2025-02-06,Diya Rao,Kolkata,Notebook,STATIONERY,5 pcs,80.00,5,380.0,debit card,Shipped,diya.rao88@example.com
+ORD-10465,2025-06-20,Vikram Verma,Bangalore,Coffee Mug,Home & Kitchen,1 pcs,₹220.00,0,220.0,debit card,Shipped,vikram.verma40@example.com
+ORD-10466,25-May-2025,Priya Nair,Bengaluru,Desk Lamp,Home & Kitchen,3 pcs,1045.00,15,2664.75,net banking,Pending,priya.nair2@example.com
+ORD-10467,18-Oct-2025,Rahul Singh,chennai,Notebook,Stationery,2,84.00,5,159.6,DEBIT CARD,delivered,rahul.singh55@example.com
+ORD-10468,2025-06-10,Vikram Patel,Pune,USB-C Cable,Electronics,3,262.50,0,787.5,UPI,Delivered,vikram.patel66@example.com
+ORD-10469,2025-03-05,Varun Kumar,Vijayawada,Cotton T-Shirt,fashion,5,658.90,15,2800.33,CASH,Delivered,varun.kumar87@example.com
+ORD-10470,10/03/2025,Varun Singh,Mumbai,Notebook,STATIONERY,1,₹80.00,0,80.0,Net Banking,PENDING,varun.singh16@example.com
+ORD-10471,2025-01-02,Kiran Rao,Vijayawada,Water Bottle,home & kitchen,3 pcs,350,0,"₹1,050.00",Net Banking,cancelled,kiran.rao46@example.com
+ORD-10472,01-05-2025,Diya Sharma,Delhi,Notebook,Stationery,4,80,10,₹288.00,,cancelled,diya.sharma39@example.com
+ORD-10473,2025-08-13,Meera Verma,CHENNAI,Desk Lamp,home & kitchen,3,902.50,0,"₹2,707.50",Cash,SHIPPED,meera.verma43@example.com
+ORD-10474,02-Mar-2025,Varun Sharma,CHENNAI,Ball Pen Pack,stationery,4,120,15,408.0,Cash,cancelled,varun.sharma3@example.com
+ORD-10475,27/01/2025,Rohan Kumar,Delhi,Desk Lamp,HOME & KITCHEN,1,,15,807.5,debit card,CANCELLED,rohan.kumar36@example.com
+ORD-10476,2025-08-31,Sanjay Reddy,Pune,Ball Pen Pack,Stationery,4,₹120.00,15,₹408.00,UPI,returned,sanjay.reddy19@example.com
+ORD-10477,07-14-2025,Arjun Sharma,Jaipur,Ball Pen Pack,Stationery,1,114.00,5,108.3,cash,RETURNED,arjun.sharma92@example.com
+ORD-10478,01-01-2025,Arjun Patel,Delhi,Wireless Mouse,ELECTRONICS,,₹617.50,0,1235.0,UPI,PENDING,arjun.patel86@example.com
+ORD-10479,2025-10-29, Aarav Singh ,Chennai,Coffee Mug,home & kitchen,3,₹220.00,5,₹627.00,Net Banking, RETURNED ,aarav.singh84@example.com
+ORD-10480,10-07-2025,Neha Patel,Mumbai,Cotton T-Shirt,Fashion,1,₹569.05,5,540.6,NET BANKING,pending,neha.patel72@example.com
+ORD-10481,2025-09-05,Meera Gupta,Vijayawada,USB-C Cable,Electronics,4,₹237.50,15,₹807.50,cash,returned,meera.gupta95@example.com
+ORD-10482,2025-03-26,Neha Verma,Vijayawada,Desk Lamp,HOME & KITCHEN,5,₹902.50,10,4061.25,cash,returned,neha.verma59@example.com
+ORD-10483,18/05/2025,Vikram Singh,Pune,Water Bottle,Home & Kitchen,2,350,0,700.0,Net Banking,delivered,vikram.singh83@example.com
+ORD-10484,2025-11-20,Ananya Patel,Visakhapatnam,USB-C Cable,electronics,1,250.00,5%,237.5,net banking,pending,ananya.patel46@example.com
+ORD-10485,26-Oct-2025,Ananya Rao,chennai,Water Bottle,home & kitchen,1,385.00,5,365.75,UPI,cancelled,ananya.rao93@example.com
+ORD-10486,03-Apr-2025,Arjun Gupta,Chennai,Cotton T-Shirt,fashion,1,628.95,0,628.95,CASH,SHIPPED,arjun.gupta19@example.com
+ORD-10487,2025-09-27, Diya Verma ,Mumbai,Cotton T-Shirt,FASHION,4,₹569.05,15,1934.77,Credit Card, DELIVERED ,diya.verma35@example.com
+ORD-10488,06-23-2025,Rohan Das,HYDERABAD,Wireless Mouse,electronics,1,715.00,0,715.0,UPI,SHIPPED,rohan.das6@example.com
+ORD-10489,2025-03-14,Diya Singh,Pune,USB-C Cable,ELECTRONICS,5,262,0,1312.5,UPI,SHIPPED,diya.singh29@example.com
+ORD-10490,03-02-2025,Diya Rao,Delhi,USB-C Cable,Electronics,5,₹250.00,0,1250.0,DEBIT CARD,DELIVERED,diya.rao14@example.com
+ORD-10491,03-18-2025,Kiran Nair,Delhi,Water Bottle,HOME & KITCHEN,1,₹332.50,0,332.5,credit card,pending,kiran.nair17@example.com
+ORD-10492,04/09/2025,Rohan Verma,Delhi,Coffee Mug,home & kitchen,4,231.00,5,877.8,cash,Returned,rohan.verma54@example.com
+ORD-10493,02/01/2025,Vikram Das,Mumbai,USB-C Cable,Electronics,2 pcs,250,5,475.0,Credit Card,Delivered,vikram.das71@example.com
+ORD-10494,12-Mar-2025,Varun Verma,Mumbai,Ball Pen Pack,stationery,2,₹114.00,10,205.2,upi,SHIPPED,varun.verma4@example.com
+ORD-10495,01-07-2025,Rohan Gupta,Chennai,USB-C Cable,ELECTRONICS,2,237.50,0,475.0,Net Banking,cancelled,rohan.gupta2@example.com
+ORD-10496,30/03/2025,Kiran Reddy,CHENNAI,Wireless Mouse,ELECTRONICS,1,715,0,715.0,net banking,shipped,kiran.reddy12@example.com
+ORD-10497,29-Jan-2025,Vikram Verma,chennai,Ball Pen Pack,stationery,4,132.00,0,528.0,Credit Card,cancelled,vikram.verma83@example.com
+ORD-10498,07-05-2025,Arjun Patel,Pune,USB-C Cable,ELECTRONICS,1,₹237.50,0,₹237.50,NET BANKING,Pending,arjun.patel5@example.com
+ORD-10499,10-16-2025,Ananya Rao,Bangalore,Bluetooth Speaker,Electronics,5 pcs,"1,378",0,6887.5,Cash,DELIVERED,ananya.rao17@example.com
+ORD-10500,2025-09-15,Ishita Reddy,Delhi,Running Shoes,FASHION,5,"₹1,710.00",15,7267.5,Credit Card,delivered,ishita.reddy28@example.com
+ORD-10501,25-Sep-2025,Sanjay Kumar,CHENNAI,Desk Lamp,HOME & KITCHEN,5,"1,045",0,5225.0,DEBIT CARD,CANCELLED,sanjay.kumar78@example.com
+ORD-10502,03-15-2025,Diya Kumar,Jaipur,Cotton T-Shirt,Fashion,1,569.05,0,569.05,debit card,RETURNED,
+ORD-10503,03-05-2025,Sneha Rao,Vijayawada,Water Bottle,HOME & KITCHEN,4,350.00,0,1400.0,net banking,CANCELLED,sneha.rao65@example.com
+ORD-10504,15-Oct-2025,Sneha Rao,HYDERABAD,Bluetooth Speaker,ELECTRONICS,1,"₹1,450.00",0,1450.0,UPI,Shipped,sneha.rao60@example.com
+ORD-10505,2025-02-25,Rahul Singh,Vijayawada,USB-C Cable,ELECTRONICS,1,250.00,0%,250.0,cash,Cancelled,rahul.singh20@example.com
+ORD-10506,04-Nov-2025,Sneha Kumar,Mumbai,Coffee Mug,HOME & KITCHEN,5,₹209.00,5,992.75,Cash,Delivered,sneha.kumar11@example.com
+ORD-10507,20/08/2025,Rohan Reddy,Pune,Running Shoes,Fashion,1,"1,800",0,1800.0,Cash,Returned,rohan.reddy61@example.com
+ORD-10508,01-06-2025,Vikram Kumar,Kolkata,coffee mug,home & kitchen,5,231,0,1155.0,NET BANKING,returned,vikram.kumar19@example.com
+ORD-10509,02/01/2025,Sneha Gupta,bangalore,Running Shoes,fashion,3,1980.00,10,5346.0,Cash,Shipped,sneha.gupta27@example.com
+ORD-10510,06-04-2025,Ananya Das,hyderabad,Coffee Mug,HOME & KITCHEN,3,209,0,627.0,debit card,returned,ananya.das55@example.com
+ORD-10511,2025-08-12,Meera Kumar,visakhapatnam,Bluetooth Speaker,ELECTRONICS,2 pcs,1595.00,10%,"₹2,871.00",CASH,pending,meera.kumar53@example.com
+ORD-10512,2025-09-15,Diya Nair,Jaipur,Desk Lamp,Home & Kitchen,1,₹997.50,5,947.62,net banking,Delivered,diya.nair60@example.com
+ORD-10513,05-26-2025,Arjun Verma,HYDERABAD,Coffee Mug,home & kitchen,2 pcs,242.00,5,₹459.80,Debit Card,Pending,arjun.verma95@example.com
+ORD-10514,05-04-2025,Priya Gupta,,Notebook,Stationery,5,84,0,₹420.00,net banking,cancelled,priya.gupta13@example.com
+ORD-10515,18/11/2025,Ishita Kumar,Vizag,USB-C Cable,Electronics,5,₹262.50,0,1312.5,Debit Card,Returned,ishita.kumar11@example.com
+ORD-10516,04-06-2025,Priya Verma,Hyderabad,Notebook,stationery,4,80.00,5,304.0,CREDIT CARD,Shipped,
+ORD-10517,04-Mar-2025,Rahul Das,Bangalore,USB-C Cable,Electronics,4,275,5,1045.0,UPI,Shipped,rahul.das63@example.com
+ORD-10518,11-21-2025,Rahul Reddy,Mumbai,Running Shoes,Fashion,,1800.00,0,7200.0,CASH,Shipped,rahul.reddy70@example.com
+ORD-10519,11-07-2025,Aarav Kumar,visakhapatnam,Water Bottle,home & kitchen,1,₹350.00,0,350.0,UPI,Returned,aarav.kumar89@example.com
+ORD-10520,06-28-2025,Rohan Rao,Pune,Cotton T-Shirt,FASHION,2 pcs,569.05,10,1024.29,net banking,pending,rohan.rao99@example.com
+ORD-10521,2025-08-17,Priya Rao,CHENNAI,Ball Pen Pack,stationery,4,₹126.00,5,478.8,CASH,Returned,priya.rao66@example.com
+ORD-10522,06-30-2025,Kiran Das,Kolkata,Water Bottle,HOME & KITCHEN,5,₹385.00,0,1925.0,Cash,DELIVERED,kiran.das2@example.com
+ORD-10523,2025-06-14,Meera Sharma,Delhi,Ball Pen Pack,STATIONERY,4,₹132.00,0,528.0,Credit Card,returned,meera.sharma88@example.com
+ORD-10524,2025-01-26,Sanjay Verma,Delhi,Coffee Mug,HOME & KITCHEN,2,220.00,0,440.0,Cash,Cancelled,sanjay.verma74@example.com
+ORD-10525,10-01-2025,Aarav Nair,Pune,Notebook,Stationery,4,76.00,5,288.8,Net Banking,DELIVERED,aarav.nair41@example.com
+ORD-10526,10-Sep-2025,Sneha Das,Hyderabad,Running Shoes,Fashion,3,"₹1,890.00",15,4819.5,UPI,Pending,
+ORD-10527,23/01/2025,Varun Gupta,Visakhapatnam,Wireless Mouse,ELECTRONICS,1,650.00,5,₹617.50,UPI,DELIVERED,varun.gupta41@example.com
+ORD-10528,09-25-2025,Neha Kumar,Jaipur,Running Shoes,fashion,4,1710.00,15,5814.0,net banking,SHIPPED,neha.kumar32@example.com
+ORD-10529,04-19-2025,Rahul Patel,,USB-C Cable,Electronics,4,237.50,10,855.0,UPI,SHIPPED,rahul.patel59@example.com
+ORD-10530,2025-07-06, Rahul Kumar ,visakhapatnam,USB-C Cable,Electronics,2,250.00,15,425.0,Cash,CANCELLED,rahul.kumar96@example.com
+ORD-10531,01-15-2025,Diya Patel,HYDERABAD,Cotton T-Shirt,FASHION,2,599.00,10,1078.2,CASH,Returned,diya.patel13@example.com
+ORD-10532,2025-07-26,Aarav Verma,Kolkata,Ball Pen Pack,stationery,3,120,5,342.0,Credit Card,RETURNED,aarav.verma31@example.com
+ORD-10533,07-27-2025,Diya Singh,Bengaluru,Water Bottle,home & kitchen,2,₹385.00,0,770.0,cash,cancelled,diya.singh1@example.com
+ORD-10534,05-03-2025,Diya Kumar,Visakhapatnam,Bluetooth Speaker,Electronics,4,"₹1,450.00",0,5800.0,credit card,PENDING,diya.kumar10@example.com
+ORD-10535,01/01/2025,Rohan Sharma,Jaipur,Coffee Mug,Home & Kitchen,4,242.00,10,871.2,CASH,Shipped,rohan.sharma95@example.com
+ORD-10536,07-Sep-2025,Meera Nair,Vijayawada,Coffee Mug,HOME & KITCHEN,5,220.00,10,990.0,DEBIT CARD,PENDING,
+ORD-10537,2025-07-02,Rahul Sharma,chennai,Running Shoes,fashion,2,1800.00,0,3600.0,cash,delivered,rahul.sharma87@example.com
+ORD-10538,19-Jun-2025,Vikram Nair,Vizag,Notebook,STATIONERY,3,80,10,₹216.00,Cash,Returned,vikram.nair45@example.com
+ORD-10539,18-Mar-2025,Kiran Reddy,hyderabad,Cotton T-Shirt,fashion,2,₹628.95,15,1069.22,net banking,Pending,kiran.reddy76@example.com
+ORD-10540,06-30-2025,Diya Sharma,Vijayawada,Water Bottle,HOME & KITCHEN,1,367.50,5,₹349.12,UPI,DELIVERED,diya.sharma56@example.com
+ORD-10541,07-01-2025,Priya Reddy,Pune,Ball Pen Pack,Stationery,1,₹126.00,10,113.4,credit card,CANCELLED,priya.reddy99@example.com
+ORD-10542,04-Jun-2025,Ananya Rao,chennai,Running Shoes,fashion,5,"1,800",5,"₹8,550.00",DEBIT CARD,DELIVERED,ananya.rao88@example.com
+ORD-10543,04/08/2025,Ishita Gupta,Vijayawada,Coffee Mug,HOME & KITCHEN,4,231.00,0,924.0,Cash,Cancelled,ishita.gupta38@example.com
+ORD-10544,23-Sep-2025,Aarav Verma,Chennai,Running Shoes,FASHION,1,"₹1,890.00",0,1890.0,Cash,delivered,aarav.verma16@example.com
+ORD-10545,15-Mar-2025,Ishita Das,Visakhapatnam,Wireless Mouse,electronics,2,715,0,"₹1,430.00",Net Banking,cancelled,ishita.das9@example.com
+ORD-10546,07/05/2025,Aarav Kumar,Jaipur,USB-C Cable,electronics,5,₹237.50,10,1068.75,credit card,DELIVERED,aarav.kumar70@example.com
+ORD-10547,03-16-2025,Kiran Das,Vijayawada,Bluetooth Speaker,Electronics,1,"₹1,522.50",0,1522.5,UPI,shipped,kiran.das64@example.com
+ORD-10548,02-Aug-2025,Meera Rao,Kolkata,Running Shoes,FASHION,1,1890.00,0,1890.0,CASH,Shipped,meera.rao18@example.com
+ORD-10549,14/09/2025,Sneha Nair,Pune,Wireless Mouse,electronics,2,650.00,5,1235.0,Net Banking,Shipped,sneha.nair39@example.com
+ORD-10550,07-Nov-2025,Varun Verma,bangalore,Cotton T-Shirt,fashion,4,628.95,15%,2138.43,Credit Card,RETURNED,varun.verma94@example.com
+ORD-10551,2025-06-15,Rohan Patel,Bengaluru,USB-C Cable,electronics,4 pcs,₹262.50,0,1050.0,credit card,SHIPPED,
+ORD-10552,19-Aug-2025,Meera Das,hyderabad,Notebook,Stationery,3,76.00,15,193.8,cash,Shipped,meera.das25@example.com
+ORD-10553,13-Mar-2025,Diya Das,hyderabad,USB-C Cable,electronics,2,238,10,427.5,upi,Pending,diya.das61@example.com
+ORD-10554,02-04-2025,Vikram Gupta,Delhi,Bluetooth Speaker,electronics,5,1450.00,10,6525.0,Cash,Cancelled,vikram.gupta38@example.com
+ORD-10555,28-May-2025,Varun Rao,Kolkata,Coffee Mug,home & kitchen,1,220.00,15,187.0,UPI,returned,varun.rao84@example.com
+ORD-10556,2025-06-21,Aarav Sharma,Delhi,Running Shoes,fashion,3,1800.00,0,5400.0,UPI,Shipped,aarav.sharma54@example.com
+ORD-10557,19/05/2025,Priya Das,Bangalore,Desk Lamp,home & kitchen,4,950.00,0,3800.0,UPI,Delivered,priya.das26@example.com
+ORD-10558,01-27-2025,,Kolkata,Wireless Mouse,electronics,5,682,0,3412.5,CASH,CANCELLED,vikram.das8@example.com
+ORD-10559,2025-07-31,Ananya Patel,Bengaluru,Bluetooth Speaker,electronics,1,"₹1,450.00",0,"₹1,450.00",Net Banking,Returned,ananya.patel32@example.com
+ORD-10560,02-09-2025,Kiran Kumar,Jaipur,Running Shoes,FASHION,4,"1,710",15,5814.0,UPI, pending ,kiran.kumar38@example.com
+ORD-10561,15/09/2025,Neha Patel,Vizag,Water Bottle,home & kitchen,3,₹385.00,5,"₹1,097.25",upi,delivered,neha.patel16@example.com
+ORD-10562,28-Feb-2025,Meera Kumar,HYDERABAD,Ball Pen Pack,STATIONERY,4,126.00,0,504.0,upi,cancelled,meera.kumar50@example.com
+ORD-10563,08-09-2025,Sneha Sharma,Mumbai,Ball Pen Pack,stationery,4 pcs,120.00,5,456.0,Net Banking,DELIVERED,sneha.sharma97@example.com
+ORD-10564,25/02/2025,Aarav Gupta,Jaipur,Running Shoes,FASHION,4,1710.00,5%,6498.0,NET BANKING,cancelled,aarav.gupta88@example.com
+ORD-10565,10-20-2025,Kiran Reddy,Mumbai,Desk Lamp,HOME & KITCHEN,3,950.00,15,"₹2,422.50",CASH,DELIVERED,
+ORD-10566,01-05-2025,Neha Kumar,Vijayawada,Cotton T-Shirt,fashion,1,628.95,5,597.5,Cash,delivered,neha.kumar34@example.com
+ORD-10567,2025-11-19,Sanjay Rao,Pune,Cotton T-Shirt,Fashion,2,599,15,1018.3,CREDIT CARD,Shipped,sanjay.rao92@example.com
+ORD-10568,11-04-2025,Kiran Rao,Hyderabad,Coffee Mug,home & kitchen,5,₹209.00,0,1045.0,Credit Card,PENDING,kiran.rao10@example.com
+ORD-10569,2025-11-07,Rahul Verma,Pune,Notebook,STATIONERY,1,80.00,10,₹72.00,DEBIT CARD,PENDING,rahul.verma41@example.com
+ORD-10570,2025-10-26,Vikram Singh,Jaipur,Coffee Mug,Home & Kitchen,2,231.00,10,415.8,UPI,Shipped,vikram.singh7@example.com
+ORD-10571,18-May-2025,Priya Nair,Visakhapatnam,Desk Lamp,HOME & KITCHEN,4,950,5,3610.0,credit card,Returned,priya.nair47@example.com
+ORD-10572,05/09/2025,Diya Gupta,Vizag,Desk Lamp,Home & Kitchen,1 pcs,₹950.00,10,855.0,Net Banking,shipped,diya.gupta44@example.com
+ORD-10573,2025-03-17,Meera Reddy,Bengaluru,Running Shoes,FASHION,4,1980.00,0%,7920.0,Net Banking,Cancelled,meera.reddy56@example.com
+ORD-10574,07-18-2025,Aarav Kumar,Bangalore,Notebook,stationery,5,₹88.00,0,440.0,Cash,pending,aarav.kumar93@example.com
+ORD-10575,12-Aug-2025,Aarav Reddy,Delhi,Cotton T-Shirt,fashion,,628.95,0,2515.8,DEBIT CARD,cancelled,aarav.reddy66@example.com
+ORD-10576,10/09/2025,Ishita Das,Pune,USB-C Cable,ELECTRONICS,2,₹250.00,15,₹425.00,debit card,DELIVERED,ishita.das79@example.com
+ORD-10577,28/05/2025,Meera Reddy,Delhi,Water Bottle,Home & Kitchen,2 pcs,332,10,598.5,debit card,CANCELLED,meera.reddy66@example.com
+ORD-10578,03-Oct-2025, Sanjay Kumar ,Hyderabad,Bluetooth Speaker,ELECTRONICS,1 pcs,1595.00,10,1435.5,credit card,Delivered,sanjay.kumar91@example.com
+ORD-10579,2025-02-14,Varun Reddy,Vijayawada,Running Shoes,Fashion,4,1800.00,0,7200.0,,pending,varun.reddy5@example.com
+ORD-10580,17-Nov-2025,Arjun Reddy,Visakhapatnam,Coffee Mug,home & kitchen,2,,0,484.0,UPI,DELIVERED,arjun.reddy12@example.com
+ORD-10581,13/10/2025,Vikram Patel,Hyderabad,Running Shoes,FASHION,1,1890.00,0,1890.0,net banking,shipped,vikram.patel38@example.com
+ORD-10582,06-Oct-2025,Rahul Nair,Vijayawada,Running Shoes,Fashion,,1800.00,0,"₹9,000.00",cash,PENDING,rahul.nair45@example.com
+ORD-10583,30-Jul-2025,Ishita Verma,CHENNAI,Cotton T-Shirt,fashion,4,658.90,5,2503.82,credit card,Delivered,
+ORD-10584,11-22-2025,Varun Sharma,Pune,Cotton T-Shirt,Fashion,2,599.00,10,1078.2,UPI,pending,varun.sharma93@example.com
+ORD-10585,02/02/2025,Aarav Verma,Bangalore,Coffee Mug,home & kitchen,3,242.00,0,726.0,UPI,Returned,aarav.verma28@example.com
+ORD-10586,2025-02-22,Vikram Patel,Hyderabad,Wireless Mouse,Electronics,1,715.00,10,₹643.50,net banking,CANCELLED,vikram.patel52@example.com
+ORD-10587,08-01-2025,Rohan Rao,bangalore,USB-C Cable,Electronics,1,275,15,233.75,UPI,Delivered,rohan.rao39@example.com
+ORD-10588,30-Aug-2025,Kiran Nair,Mumbai,USB-C Cable,Electronics,3,275.00,10,742.5,CASH,PENDING,kiran.nair51@example.com
+ORD-10589,2025-01-13,Meera Singh,Bangalore,Cotton T-Shirt,FASHION,2,659,10,1186.02,Cash,shipped,meera.singh63@example.com
+ORD-10590,31-Aug-2025,Priya Patel,Bengaluru,Notebook,STATIONERY,4,88.00,0,352.0,net banking,RETURNED,priya.patel27@example.com
+ORD-10591,2025-05-01,Sanjay Singh,Vijayawada,Desk Lamp,Home & Kitchen,4,₹950.00,10,"₹3,420.00",DEBIT CARD,CANCELLED,sanjay.singh15@example.com
+ORD-10592,03-13-2025,Aarav Verma,Vijayawada,Notebook,STATIONERY,5 pcs,84,10,378.0,net banking,Cancelled,aarav.verma84@example.com
+ORD-10593,10-Jul-2025,Rohan Kumar,Pune,desk lamp,HOME & KITCHEN,2 pcs,"1,045",5,"₹1,985.50",net banking,Returned,
+ORD-10594,18/02/2025,Sneha Reddy,Hyderabad,Water Bottle,Home & Kitchen,2,₹350.00,5%,665.0,net banking,cancelled,sneha.reddy25@example.com
+ORD-10595,2025-11-16,Kiran Rao,Kolkata,Bluetooth Speaker,Electronics,3,"₹1,450.00",15,"₹3,697.50",Cash,pending,kiran.rao83@example.com
+ORD-10596,2025-05-22,Sanjay Verma,Delhi,Bluetooth Speaker,Electronics,5,1595.00,0,"₹7,975.00",Net Banking,Cancelled,sanjay.verma7@example.com
+ORD-10597,04/06/2025,Rohan Singh,Vijayawada,Running Shoes,FASHION,4,1800.00,0,7200.0,NET BANKING,DELIVERED,rohan.singh36@example.com
+ORD-10598,09/05/2025,Ishita Kumar,Kolkata,Desk Lamp,Home & Kitchen,4,997.50,10,3591.0,upi,Returned,ishita.kumar96@example.com
+ORD-10599,03-Jan-2025,Aarav Patel,Vijayawada,Coffee Mug,HOME & KITCHEN,5 pcs,220.00,5,1045.0,NET BANKING,PENDING,aarav.patel91@example.com
+ORD-10600,08/11/2025,Kiran Rao,HYDERABAD,Bluetooth Speaker,electronics,1,"₹1,522.50",0,"₹1,522.50",CASH,cancelled,
+ORD-10262,03-17-2025,Ishita Reddy,bangalore,Wireless Mouse,Electronics,2,715.00,5,1358.5,debit card,DELIVERED,ishita.reddy19@example.com
+ORD-10133,30/10/2025,Meera Nair,Jaipur,Notebook,Stationery,3,88.00,5,250.8,UPI,SHIPPED,meera.nair63@example.com
+ORD-10576,10/09/2025,Ishita Das,Pune,USB-C Cable,ELECTRONICS,2,₹250.00,15,₹425.00,debit card,DELIVERED,ishita.das79@example.com
+ORD-10455,26-Apr-2025,,,Coffee Mug,HOME & KITCHEN,2 pcs,₹220.00,10,₹396.00,UPI,SHIPPED,ishita.verma45@example.com
+ORD-10338,09-05-2025,Rohan Reddy,Kolkata,USB-C Cable,Electronics,1,238,0,₹237.50,CASH,delivered,rohan.reddy16@example.com
+ORD-10581,13/10/2025,Vikram Patel,Hyderabad,Running Shoes,FASHION,1,1890.00,0,1890.0,net banking,shipped,vikram.patel38@example.com
+ORD-10317,23/08/2025,Priya Sharma,Pune,Notebook,STATIONERY,1,84.00,5,₹79.80,Cash,shipped,priya.sharma63@example.com
+ORD-10440,03/10/2025,Aarav Verma,Kolkata,USB-C Cable,ELECTRONICS,3,275.00,0,₹825.00,credit card,RETURNED,aarav.verma25@example.com
+ORD-10054,24-Jan-2025,Rahul Nair,Pune,Running Shoes,Fashion,1,1800.00,10,1620.0,UPI,Pending,rahul.nair54@example.com
+ORD-10398,11/10/2025,Sneha Sharma,Kolkata,Ball Pen Pack,STATIONERY,1,120.00,0,120.0,net banking,delivered,sneha.sharma32@example.com
+ORD-10061,10-28-2025,Arjun Reddy,Delhi,Notebook,STATIONERY,5 pcs,76,5,₹361.00,NET BANKING,RETURNED,arjun.reddy74@example.com
+ORD-10586,2025-02-22,Vikram Patel,Hyderabad,Wireless Mouse,Electronics,1,715.00,10,₹643.50,net banking,CANCELLED,vikram.patel52@example.com
+ORD-10497,29-Jan-2025,Vikram Verma,chennai,Ball Pen Pack,stationery,4,132.00,0,528.0,Credit Card,cancelled,vikram.verma83@example.com
+ORD-10273,2025-11-21,Ishita Kumar,bangalore,USB-C Cable,ELECTRONICS,1,₹262.50,15,223.12,DEBIT CARD,delivered,ishita.kumar73@example.com
+ORD-10279,08-27-2025,Ananya Rao,Mumbai,Wireless Mouse,ELECTRONICS,1,617.50,15,524.88,upi,Shipped,ananya.rao39@example.com
